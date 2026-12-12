@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B140E">
+<meta name="color-scheme" content="dark light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ก้าวรวมใจ">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="ก้าวรวมใจ">
+<meta property="og:url" content="https://phaskrsaysen3-eng.github.io/kaoruamjai-02-beta/">
+<meta property="og:title" content="ก้าวรวมใจ: แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ">
+<meta property="og:description" content="แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที พร้อมคลัง 32 ท่าบริหาร 3D และก๊วนเพื่อนบ้าน">
+<meta property="og:image" content="https://phaskrsaysen3-eng.github.io/kaoruamjai-02-beta/img/og.jpg">
+<meta property="og:image:alt" content="ก้าวรวมใจ แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ ภารกิจเดิน 15 นาที">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<title>ก้าวรวมใจ: แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ</title>
+<meta name="description" content="แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที พร้อมตัวละคร 3D โตได้ คลัง 32 ท่าบริหาร และก๊วนเพื่อนบ้าน">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css?v=64">
+<link rel="stylesheet" href="css/base.css?v=64">
+<link rel="stylesheet" href="css/home.css?v=64">
+<script src="js/boot.js?v=64"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip_main">ข้ามไปเนื้อหา</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap head-shell">
+    <div class="head-capsule-wrap">
+      <div class="head-inner">
+        <a class="brand script" href="./" aria-label="หน้าแรก ก้าวรวมใจ" data-i18n-aria="brand_aria">
+          <img src="assets/logo.svg" alt="" width="30" height="30">
+          <span data-i18n="brand">ก้าวรวมใจ</span>
+        </a>
+
+        <div class="head-inline-nav" role="navigation" aria-label="เมนูด่วน" data-i18n-aria="quick_nav_aria">
+          <a href="#heroSec" class="is-active" data-nav="heroSec" aria-current="page" data-i18n="nav_home">หน้าแรก</a>
+          <a href="app.html#/step" data-i18n="nav_app">แอป</a>
+          <a href="credits.html" data-i18n="nav_credits">เครดิต</a>
+        </div>
+
+        <div class="head-right">
+          <div class="nav-menu-wrap">
+            <button type="button" class="nav-menu-btn" id="navMenuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="เปิดเมนูนำทาง" data-i18n-aria="menu_open_aria">
+              <svg class="ic-bars" aria-hidden="true" width="20" height="16" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="2" y1="4" x2="22" y2="4"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="2" y1="16" x2="22" y2="16"/></svg>
+              <svg class="ic-x" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก" data-i18n-aria="main_nav_aria">
+        <div class="nav-links-group">
+          <a class="is-active" href="#heroSec" data-nav="heroSec" data-i18n="nav_home">หน้าแรก</a>
+          <a href="#story" data-nav="story" data-i18n="nav_why">ทำไมต้องเดิน</a>
+          <a href="#features" data-nav="features" data-i18n="nav_parts">3 ส่วนหลัก</a>
+          <a href="#steps" data-nav="steps" data-i18n="nav_steps">วิธีใช้ 3 ขั้น</a>
+          <a href="credits.html" data-i18n="nav_credits">เครดิต</a>
+        </div>
+
+        <div class="nav-tools-group">
+          <div class="nav-tools-row">
+            <button type="button" class="dn-switch" id="themeBtn" role="switch" aria-checked="true" aria-label="สลับโหมดกลางวันและกลางคืน" title="สลับโหมดมืดและโหมดสว่าง" data-i18n-aria="theme_aria" data-i18n-title="theme_title">
+              <span class="dn-sky" aria-hidden="true">
+                <span class="dn-cloud"></span>
+                <svg class="dn-stars" aria-hidden="true" width="16" height="14" viewBox="0 0 16 14" fill="currentColor"><circle cx="3" cy="4" r="1.2"/><circle cx="11" cy="2.5" r="1"/><circle cx="8" cy="9.5" r="1.3"/><circle cx="14" cy="8" r=".9"/></svg>
+              </span>
+              <span class="dn-thumb" aria-hidden="true">
+                <svg class="ic-sun" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                <svg class="ic-moon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              </span>
+            </button>
+
+            <div class="notif-wrap">
+              <button type="button" class="bell-btn" id="bellBtn" aria-expanded="false" aria-controls="notifPop" aria-label="การแจ้งเตือนก๊วนบ้านสวน" title="การแจ้งเตือนก๊วนบ้านสวน" data-i18n-aria="bell_aria" data-i18n-title="bell_aria">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span class="bell-badge tnum" id="bellBadge">3</span>
+              </button>
+            </div>
+
+            <button type="button" class="ctrl-btn" id="langBtn" aria-label="สลับภาษา" title="สลับภาษาไทยและอังกฤษ" data-i18n-aria="lang_aria" data-i18n-title="lang_title">EN</button>
+          </div>
+
+          <div class="nav-a11y-row">
+            <span class="a11y-lbl" data-i18n="a11y_tools">เครื่องมือช่วยอ่าน:</span>
+            <div class="a11y-group">
+              <button type="button" class="ctrl-btn" id="sizeBtn" aria-label="ปรับขนาดตัวอักษร" title="ปรับขนาดตัวอักษร" data-i18n-aria="size_aria" data-i18n-title="size_aria">ก <span id="sizeVal">ปกติ</span></button>
+              <button type="button" class="ctrl-btn" id="motionBtn" aria-label="เปิดหรือลดการเคลื่อนไหว" title="เปิดหรือลดการเคลื่อนไหว" data-i18n-aria="motion_aria" data-i18n-title="motion_aria">
+                <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M4.2 7.5l2.6 1.5M17.2 15l2.6 1.5M4.2 16.5l2.6-1.5M17.2 9l2.6-1.5"/><circle cx="12" cy="12" r="3"/></svg>
+                <span id="motionVal">โมชั่นปกติ</span>
+              </button>
+              <button type="button" class="ctrl-btn" id="speakBtn" aria-label="ฟังเสียงอ่านหน้านี้" title="ฟังเสียงอ่านหน้านี้" data-i18n-aria="speak_aria" data-i18n-title="speak_aria">
+                <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                <span data-i18n="speak">ฟังเสียงอ่าน</span>
+              </button>
+            </div>
+          </div>
+
+          <a class="head-cta" href="app.html#/step" data-i18n="try_app">เข้าใช้งานแอป</a>
+        </div>
+      </nav>
+
+      <div class="notif-pop" id="notifPop" role="region" aria-label="อัปเดตล่าสุด" data-i18n-aria="notif_region_aria">
+        <div class="notif-head">
+          <b data-i18n="notif_title">ความเคลื่อนไหวก๊วนบ้านสวน</b>
+          <button type="button" class="notif-mark" id="notifMarkAll" data-i18n="notif_read">อ่านทั้งหมด</button>
+        </div>
+        <ul class="notif-list" id="notifList"></ul>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-prog" aria-hidden="true"><i id="scrollBar"></i></div>
+</header>
+
+<main id="main">
+  <!-- Section 1: Canva Split Editorial Hero (Peeking Chibi Mascot + Tilted 5-Card Kaoruamjai Collage) -->
+  <section class="hero" id="heroSec">
+    <div class="wrap hero-shell">
+      <div class="hero-body">
+        <div class="hero-wordmark">
+          <img class="hero-peek" src="assets/character/peek.png" width="633" height="613" fetchpriority="high" alt="ตัวละครก้าวรวมใจโบกมือทักทาย" data-i18n-alt="alt_peek">
+          <h1 data-i18n="hero_h1">ก้าวรวมใจ</h1>
+          <img class="hero-peek-hand" src="assets/character/peek-hand.png" width="633" height="613" alt="" aria-hidden="true">
+        </div>
+        <p class="hero-kicker" data-i18n="hero_kicker">เพื่อสุขภาพผู้สูงอายุทุกวัน</p>
+        <p class="hero-sub" data-i18n="hero_sub">แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที</p>
+        <div class="hero-ctas">
+          <a class="hero-btn primary" href="app.html#/step" data-i18n="hero_cta_app">เริ่มต้นการใช้งาน</a>
+          <button type="button" class="hero-btn secondary" id="quickDemoBtn" data-i18n="hero_cta_demo">เรียนรู้เพิ่มเติม</button>
+        </div>
+      </div>
+
+      <div class="hero-collage" aria-label="ภาพตัวอย่างแอปและกิจกรรมก้าวรวมใจ" data-i18n-aria="collage_aria">
+        <div class="collage-grid">
+          <div class="collage-col col-a">
+            <figure class="collage-tile pos-bottom"><img src="img/hero-card-couple.jpg" width="540" height="720" fetchpriority="high" alt="ผู้สูงอายุเดินออกกำลังกายคู่กันยามเช้า" data-i18n-alt="alt_couple"></figure>
+            <figure class="collage-tile is-screen"><img src="img/app-step.png" width="390" height="844" fetchpriority="high" alt="หน้าแอปภารกิจเดิน 15 นาที" data-i18n-alt="alt_app_step"><figcaption class="mockup-en-cap" data-i18n="cap_step">15-Min Daily Walk</figcaption></figure>
+            <figure class="collage-tile pos-top"><img src="img/hero-card-solo.jpg" width="540" height="720" alt="คุณป้ายิ้มสดใสเดินออกกำลังกายในสวน" data-i18n-alt="alt_solo"></figure>
+          </div>
+          <div class="collage-col col-b">
+            <figure class="collage-tile is-screen"><img src="img/app-me.webp" width="390" height="844" alt="หน้าตัวละคร 3D โตได้" data-i18n-alt="alt_app_me"><figcaption class="mockup-en-cap" data-i18n="cap_me">Level 7 Growing Buddy</figcaption></figure>
+            <figure class="collage-tile pos-top"><img src="img/hero-card-club.jpg" width="540" height="720" alt="ก๊วนเพื่อนบ้านเดินด้วยกันในสวนสาธารณะ" data-i18n-alt="alt_club"></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Symmetrical Botanical Arch + Elevated 01–04 Cards (Exact 8215143 Layout) -->
+  <section class="story-sec" id="story">
+    <div class="wrap">
+      <div class="quick-strip">
+        <div class="hero-icons">
+          <button type="button" class="hi-item" data-modal="walk">
+            <span class="hi-ic" aria-hidden="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="13" cy="5" r="2"/><path d="M9 20l2-6 3 2v4M7 13l3-4 4 1 3 3"/></svg></span>
+            <span data-i18n="hi_1">ลองจับเวลาเดิน</span>
+          </button>
+          <button type="button" class="hi-item" data-modal="buddy">
+            <span class="hi-ic" aria-hidden="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3l2.4 5 5.6.8-4 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4-3.9 5.6-.8z"/></svg></span>
+            <span data-i18n="hi_2">ตัวละคร 3D โตได้</span>
+          </button>
+          <button type="button" class="hi-item" data-modal="guides">
+            <span class="hi-ic" aria-hidden="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><polygon points="6 4 20 12 6 20 6 4"/></svg></span>
+            <span data-i18n="hi_3">คลัง 32 ท่า 3D</span>
+          </button>
+          <button type="button" class="hi-item" data-modal="club">
+            <span class="hi-ic" aria-hidden="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 19c1-3 3-4.5 6-4.5s5 1.5 6 4.5M15 19c.6-2 2-3.2 4-3.5"/></svg></span>
+            <span data-i18n="hi_4">ก๊วนเพื่อนบ้าน</span>
+          </button>
+        </div>
+      </div>
+      <h2 class="sec-script script" data-i18n="story_h2">ทำไมต้องเดินด้วยกันทุกวัน</h2>
+      <p class="sec-lead" data-i18n="story_lead">ออกแบบจากข้อมูลจริงของผู้สูงอายุไทย เชื่อมสุขภาพกาย ใจ และสังคมอย่างปลอดภัย</p>
+
+      <div class="center-visual" data-reveal>
+        <img class="cv-mascot mascot-bob" src="assets/character/greet.png" width="167" height="251" alt="ตัวละครก้าวรวมใจทักทาย" data-i18n-alt="alt_greet">
+        <div class="cv-phone-stage">
+          <img class="cv-phone" src="img/app-step.png" width="390" height="844" alt="หน้าแอปภารกิจเดิน 15 นาที" data-i18n-alt="alt_app_step">
+          <span class="mockup-en-cap" data-i18n="cap_step">15-Min Daily Walk</span>
+          <div class="stamp-circle" aria-hidden="true"><b data-i18n="stamp_top">32 ท่า</b><span data-i18n="stamp_sub">3D และภาพ</span></div>
+        </div>
+        <img class="cv-mascot mascot-bob delay-b" src="assets/character/happy.png" width="162" height="257" alt="ตัวละครก้าวรวมใจดีใจ" data-i18n-alt="alt_happy">
+      </div>
+
+      <div class="story-grid">
+        <div class="story-col left">
+          <article class="feat-item sheen-surface" data-reveal style="--i:0">
+            <div class="feat-head-row">
+              <div class="feat-num n1 tnum">01</div>
+              <span class="feat-kpi tnum" data-count-to="37.9" data-count-decimals="1" data-count-suffix="%">37.9%</span>
+            </div>
+            <h3 data-i18n="f1_h">เพียง 37.9% ที่เดินสม่ำเสมอ</h3>
+            <p data-i18n="f1_p">ผู้สูงอายุไทยเพียง 37.9% ออกกำลังกายประจำ (สนง.สถิติฯ 2567) เป้าหมายวันละ 15 นาทีช่วยให้เริ่มได้จริง</p>
+          </article>
+          <article class="feat-item sheen-surface" data-reveal style="--i:1">
+            <div class="feat-head-row">
+              <div class="feat-num n2 tnum">02</div>
+              <span class="feat-kpi tnum" data-i18n="kpi_2">1 ใน 3</span>
+            </div>
+            <h3 data-i18n="f2_h">สูงสุด 1 ใน 3 โดดเดี่ยวทางสังคม</h3>
+            <p data-i18n="f2_p">องค์การอนามัยโลก (WHO 2568) ชี้ว่าการเดินกับเพื่อนบ้านช่วยลดความเหงาและเพิ่มความสม่ำเสมอได้ดีขึ้น</p>
+          </article>
+        </div>
+
+        <aside class="story-emblem" data-reveal style="--i:1">
+          <div class="emblem-copy">
+            <h3 data-i18n="rib_h">ก้าวรวมใจ 3 มิติสุขภาพ</h3>
+            <p data-i18n="rib_p1">ระบบดูแลสุขภาพผู้สูงอายุ 3 มิติ กาย ใจ และสังคม ที่เปลี่ยนการเดินธรรมดาในหมู่บ้านให้สนุกและอบอุ่น</p>
+            <p data-i18n="rib_p2">คัดกรองความพร้อมด้วยเกณฑ์ Par-Q+ และแบบประเมิน Steadi ปรับท่าตามสภาพร่างกายจริง พร้อมระบบพักฟื้นอัตโนมัติ</p>
+          </div>
+          <img class="ribbon-art mascot-bob" src="assets/character/main.png" width="299" height="509" alt="ตัวละครก้าวรวมใจ" data-i18n-alt="alt_main">
+        </aside>
+
+        <div class="story-col right">
+          <article class="feat-item sheen-surface" data-reveal style="--i:2">
+            <div class="feat-head-row">
+              <div class="feat-num n3 tnum">03</div>
+              <span class="feat-kpi tnum" data-count-to="121921">121,921</span>
+            </div>
+            <h3 data-i18n="f3_h">ก๊วนปิด ปลอดภัยจากมิจฉาชีพ</h3>
+            <p data-i18n="f3_p">จากคดีหลอกลวงออนไลน์ 121,921 คดีใน 4 เดือน ก้าวรวมใจจึงเป็นก๊วนปิดเฉพาะเพื่อนบ้านที่รู้จักกันเท่านั้น</p>
+          </article>
+          <article class="feat-item sheen-surface" data-reveal style="--i:3">
+            <div class="feat-head-row">
+              <div class="feat-num n4 tnum">04</div>
+              <span class="feat-kpi tnum" data-i18n="kpi_4">32 ท่า</span>
+            </div>
+            <h3 data-i18n="f4_h">คลัง 32 ท่าบริหาร 2 โหมด</h3>
+            <p data-i18n="f4_p">มีครบทั้งคลิป 3 มิติหมุนได้ 360° และรูปภาพพร้อมคำบรรยายทีละขั้น ปรับช้าลง 0.5× เพื่อทำตามอย่างมั่นใจ</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Sculpted Dual Organic Promo Cards (Exact 8215143 Layout + Pointer Sheen) -->
+  <section class="dual-sec">
+    <div class="wrap">
+      <div class="dual-banners">
+        <div class="promo-half yellow sheen-surface" data-reveal style="--i:0">
+          <svg class="promo-accent-svg" viewBox="0 0 560 240" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <circle cx="482" cy="184" r="130" fill="currentColor" fill-opacity=".06"/>
+            <path d="M310 240C350 150 432 106 560 98" stroke="currentColor" stroke-opacity=".08" stroke-width="2.5"/>
+          </svg>
+          <div class="promo-copy">
+            <h3 class="script" data-i18n="b1_h">ตัวละคร 3D โตได้</h3>
+            <p data-i18n="b1_p">เดินครบ 15 นาที ตัวละครโตขึ้นทีละขั้น หมุนดูรอบตัว 360° และสลับโหมด 2D หรือ 3D ได้ทันที</p>
+            <button type="button" class="promo-pill-btn" data-modal="buddy" data-i18n="b1_cta">เปิดป๊อปอัพตัวละคร</button>
+          </div>
+          <img class="promo-char mascot-bob" src="assets/character/happy.png" width="162" height="257" alt="ตัวละคร 3D" data-i18n-alt="alt_promo_buddy">
+        </div>
+
+        <div class="promo-half teal sheen-surface" data-reveal style="--i:1">
+          <svg class="promo-accent-svg" viewBox="0 0 560 240" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <circle cx="482" cy="184" r="132" fill="currentColor" fill-opacity=".08"/>
+            <path d="M300 240C346 144 426 98 560 90" stroke="currentColor" stroke-opacity=".14" stroke-width="2.5"/>
+          </svg>
+          <div class="promo-copy">
+            <h3 data-i18n="b2_h">คลัง 32 ท่าบริหาร</h3>
+            <p data-i18n="b2_p">อบอุ่นร่างกาย เสริมแรง ทรงตัว และท่านั่งพักฟื้น ดูได้ทั้งคลิป 3D และรูปภาพพร้อมเสียงอ่าน</p>
+            <button type="button" class="promo-pill-btn" data-modal="guides" data-i18n="b2_cta">ดูตัวอย่างคลัง 32 ท่า</button>
+          </div>
+          <img class="promo-char mascot-bob delay-b" src="assets/character/run.png" width="152" height="221" alt="ออกกำลังกาย 32 ท่า" data-i18n-alt="alt_promo_guides">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 4-Column Showcase Cards (Exact 8215143 Layout + Sheen & Filter) -->
+  <section class="products-sec" id="features">
+    <div class="wrap">
+      <h2 class="sec-script script" data-i18n="p_h2">3 ส่วนหลักและคลังท่าออกกำลังกาย</h2>
+      <p class="sec-lead" data-i18n="p_lead">แตะที่แต่ละการ์ดเพื่อเปิดป๊อปอัพทดลองเล่น หรือกดเข้าใช้งานแอปจริงได้ทันที</p>
+
+      <div class="cat-tabs-wrap">
+        <div class="cat-tabs" id="catTabs" role="tablist" aria-label="กรองหมวดหมู่ฟีเจอร์" data-i18n-aria="cat_tabs_aria">
+          <span class="cat-indicator" id="catIndicator" aria-hidden="true"></span>
+          <button type="button" class="cat-tab active" data-cat="all" role="tab" aria-selected="true"><svg class="chip-chk" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cat_all">ทั้งหมด (4)</span></button>
+          <button type="button" class="cat-tab" data-cat="body" role="tab" aria-selected="false"><svg class="chip-chk" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cat_body">กายและก้าว</span></button>
+          <button type="button" class="cat-tab" data-cat="mind" role="tab" aria-selected="false"><svg class="chip-chk" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cat_mind">ใจและตัวละคร</span></button>
+          <button type="button" class="cat-tab" data-cat="social" role="tab" aria-selected="false"><svg class="chip-chk" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cat_social">สังคมและก๊วน</span></button>
+        </div>
+      </div>
+
+      <div class="prod-grid">
+        <article class="prod-card" data-c="body" data-modal="walk" data-reveal style="--i:0">
+          <div class="prod-inner sheen-surface">
+            <div class="prod-art has-mockup"><img class="phone-mini" src="img/app-step.png" width="390" height="844" alt="ภารกิจเดินวันนี้" data-i18n-alt="alt_c1"><span class="mockup-en-cap compact" data-i18n="cap_step_short">Walk &amp; Steps</span></div>
+            <span class="prod-benefit" data-i18n="c1_tag">วันละ 15 นาที</span>
+            <h3 data-i18n="c1_h">ภารกิจเดินและสุขภาพ</h3>
+            <div class="prod-meta" data-i18n="c1_m">นับก้าวด้วยมือถือ พร้อมกราฟ 7 วัน</div>
+            <span class="prod-foot" data-i18n="c1_b">ลองจับเวลาเดิน</span>
+          </div>
+        </article>
+
+        <article class="prod-card" data-c="mind" data-modal="buddy" data-reveal style="--i:1">
+          <div class="prod-inner sheen-surface">
+            <span class="prod-badge" data-i18n="badge_rec">แนะนำ</span>
+            <div class="prod-art"><img src="assets/character/happy.png" width="162" height="257" alt="ตัวละครโตได้" data-i18n-alt="alt_c2"></div>
+            <span class="prod-benefit" data-i18n="c2_tag">หมุนดูได้ 360°</span>
+            <h3 data-i18n="c2_h">ตัวละคร 3D โตได้</h3>
+            <div class="prod-meta" data-i18n="c2_m">เลเวล 7 นักเดินประจำ</div>
+            <span class="prod-foot" data-i18n="c2_b">แตะเล่นกับตัวละคร</span>
+          </div>
+        </article>
+
+        <article class="prod-card" data-c="social" data-modal="club" data-reveal style="--i:2">
+          <div class="prod-inner sheen-surface">
+            <div class="prod-art has-mockup"><img class="phone-mini" src="img/app-team.webp" width="390" height="844" alt="ก๊วนบ้านสวน" data-i18n-alt="alt_c3"><span class="mockup-en-cap compact" data-i18n="cap_team_short">Baan Suan Club</span></div>
+            <span class="prod-benefit" data-i18n="c3_tag">ก๊วนปิดปลอดภัย</span>
+            <h3 data-i18n="c3_h">ก๊วนเพื่อนบ้านสวน</h3>
+            <div class="prod-meta" data-i18n-html="c3_m">สมาชิก 5 คน อันดับ 1&nbsp;ตำบล</div>
+            <div class="club-av-stack" aria-hidden="true">
+              <img src="assets/avatars/daeng.png" width="32" height="32" alt="">
+              <img src="assets/avatars/chai.png" width="32" height="32" alt="">
+              <img src="assets/avatars/boon.png" width="32" height="32" alt="">
+              <img src="assets/avatars/ngam.png" width="32" height="32" alt="">
+              <img src="assets/avatars/mee.png" width="32" height="32" alt="">
+            </div>
+            <span class="prod-foot" data-i18n="c3_b">ส่งกำลังใจให้ก๊วน</span>
+          </div>
+        </article>
+
+        <article class="prod-card" data-c="body" data-modal="guides" data-reveal style="--i:3">
+          <div class="prod-inner sheen-surface">
+            <span class="prod-badge badge-new" data-i18n="badge_new">ใหม่</span>
+            <div class="prod-art"><img src="assets/character/run.png" width="152" height="221" alt="คลัง 32 ท่า" data-i18n-alt="alt_c4"></div>
+            <span class="prod-benefit" data-i18n="c4_tag">มีเสียงพากย์ไทย</span>
+            <h3 data-i18n="c4_h">คลังท่า 32 ท่า (3D และภาพ)</h3>
+            <div class="prod-meta" data-i18n="c4_m">ครบ 6 หมวด ใช้งานฟรี</div>
+            <span class="prod-foot" data-i18n="c4_b">ดูตัวอย่างท่าฝึก</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Overlapping 3-Step Botanical Showcase (Exact 8215143 Layout) -->
+  <section class="box-sec" id="steps">
+    <div class="wrap">
+      <div class="box-wrap" data-reveal>
+        <div class="box-left">
+          <div class="price-seal"><small data-i18n="seal_s">ใช้งานทันที</small><b data-i18n="seal_b">ฟรี 100%</b></div>
+          <div class="phone-big-wrap">
+            <img class="phone-big" src="img/app-me.webp" width="390" height="844" alt="หน้าจอแอปตัวละครก้าวรวมใจ" data-i18n-alt="alt_app_me">
+            <span class="mockup-en-cap" data-i18n="cap_me">Level 7 Growing Buddy</span>
+          </div>
+          <img class="char-side mascot-bob" src="assets/character/greet.png" width="167" height="251" alt="ตัวละครก้าวรวมใจ" data-i18n-alt="alt_main">
+        </div>
+        <div class="box-panel">
+          <h2 class="script" data-i18n="st_h">เริ่มต้นดูแลสุขภาพง่ายใน 3 ขั้นตอน</h2>
+          <ol class="box-steps">
+            <li><b class="tnum">1</b><span data-i18n="st_1">เปิดแอปเช็กความพร้อมร่างกาย และดูแผนท่าประจำวัน</span></li>
+            <li><b class="tnum">2</b><span data-i18n="st_2">ออกไปเดิน 15 นาที หรือทำตามคลิปแอนิเมชัน 3D ครบ 32 ท่า</span></li>
+            <li><b class="tnum">3</b><span data-i18n="st_3">ดูตัวละครเติบโตทีละขั้น และส่งกำลังใจให้เพื่อนในก๊วน</span></li>
+          </ol>
+          <div class="box-actions">
+            <a class="box-cta" href="app.html#/step" data-i18n="open_real">เปิดแอปตัวเต็ม</a>
+            <button type="button" class="box-cta ghost" data-modal="walk" data-i18n="st_cta">ลองป๊อปอัพจับเวลาเดิน</button>
+            <button type="button" class="copy-btn" id="copyLinkBtn">
+              <svg class="ic-copy" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg class="ic-check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span id="copyLinkText" data-i18n="copy_link">คัดลอกลิงก์ชวนเพื่อน</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Upgraded Interactive Daily Wellness Playground (Exact 8215143 Layout) -->
+  <section class="lab-sec" id="wellnessLab">
+    <div class="wrap">
+      <h2 class="sec-script script" data-i18n="lab_h2">ลองเล่นเครื่องมือดูแลสุขภาพวันนี้</h2>
+      <p class="sec-lead" data-i18n="lab_lead">แตะสลับโหมดด้านล่างเพื่อลองฝึกหายใจ คำนวณก้าวเดิน และเช็กความพร้อมก่อนออกเดินได้ทันที</p>
+
+      <div class="lab-tabs-wrap">
+        <div class="lab-tabs" id="labTabs" role="tablist" aria-label="เครื่องมือดูแลสุขภาพ" data-i18n-aria="lab_tabs_aria">
+          <span class="lab-indicator" id="labIndicator" aria-hidden="true"></span>
+          <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="breath">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
+            <span data-i18n="lab_t1">ฝึกหายใจ 4-4-4</span>
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="goal">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="13" cy="5" r="2"/><path d="M9 20l2-6 3 2v4M7 13l3-4 4 1 3 3"/></svg>
+            <span data-i18n="lab_t2">คำนวณเป้าเดิน</span>
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="prep">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="lab_t3">เช็กพร้อมก่อนเดิน</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lab-stage" data-reveal>
+        <!-- Pane 1: Guided 4-4-4 Breathing with Ripple & Live Countdown Arc -->
+        <div class="lab-pane active" id="labPaneBreath" role="tabpanel">
+          <div class="breath-visual">
+            <div class="breath-orb-wrap" id="breathOrbWrap" data-phase="idle">
+              <span class="breath-halo-2" aria-hidden="true"></span>
+              <span class="breath-halo" aria-hidden="true"></span>
+              <svg class="breath-arc-svg" aria-hidden="true" viewBox="0 0 200 200">
+                <circle class="breath-arc-bg" cx="100" cy="100" r="90"/>
+                <circle class="breath-arc-fg" id="breathArcFg" cx="100" cy="100" r="90"/>
+              </svg>
+              <button type="button" class="breath-orb" id="breathOrbBtn" aria-label="เริ่มหรือหยุดฝึกหายใจ 4-4-4" data-i18n-aria="breath_orb_aria">
+                <span class="breath-sec tnum" id="breathSec">4</span>
+                <span class="breath-phase" id="breathPhase" data-i18n="br_ready">พร้อมฝึกหายใจ</span>
+              </button>
+            </div>
+            <span class="breath-cycle tnum" id="breathCycle">แตะวงกลมหรือปุ่มเพื่อเริ่ม</span>
+          </div>
+          <div class="lab-info">
+            <h3 data-i18n-html="br_h">ฝึกหายใจผ่อนคลาย <span class="nowrap">4&#8209;4&#8209;4</span> ก่อนเริ่มเดิน</h3>
+            <p data-i18n="br_p">หายใจเข้าลึกๆ ช้าๆ ช่วยให้ชีพจรผ่อนคลาย เลือดไหลเวียนดี และลดอาการเหนื่อยหอบระหว่างเดิน</p>
+            <div class="lab-steps-row">
+              <div class="lab-step-pill" id="brStepIn"><b class="tnum" data-i18n="br_sec4">4 วิ</b><span data-i18n="br_in">หายใจเข้า</span></div>
+              <div class="lab-step-pill" id="brStepHold"><b class="tnum" data-i18n="br_sec4">4 วิ</b><span data-i18n="br_hold">กลั้นเบาๆ</span></div>
+              <div class="lab-step-pill" id="brStepOut"><b class="tnum" data-i18n="br_sec4">4 วิ</b><span data-i18n="br_out">หายใจออก</span></div>
+            </div>
+            <div class="lab-cta-row">
+              <button type="button" class="lab-btn" id="breathToggleBtn" data-i18n="br_start">เริ่มฝึกหายใจ</button>
+              <a class="lab-btn alt" href="app.html#/step" data-i18n="open_real">เปิดแอปตัวเต็ม</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pane 2: Walk Goal Estimator with Rolling Step Counter -->
+        <div class="lab-pane" id="labPaneGoal" role="tabpanel">
+          <div class="goal-visual">
+            <div class="goal-ring-box">
+              <svg class="goal-ring-svg" aria-hidden="true" viewBox="0 0 200 200">
+                <circle class="goal-ring-bg" cx="100" cy="100" r="84"/>
+                <circle class="goal-ring-fg" id="goalRingFg" cx="100" cy="100" r="84"/>
+              </svg>
+              <div class="goal-ring-center">
+                <img class="goal-mascot" id="goalMascot" src="assets/character/happy.png" width="120" height="150" alt="ตัวละครก้าวรวมใจ" data-i18n-alt="alt_main">
+              </div>
+            </div>
+            <span class="goal-badge-val tnum" id="goalBadgeVal">15 นาที พอดีสำหรับทุกวัน</span>
+          </div>
+          <div class="lab-info">
+            <h3 data-i18n="gl_h">เลือกเวลาเดินที่สบายสำหรับวันนี้</h3>
+            <p data-i18n="gl_p">ลองแตะเลือกเป้าหมายด้านล่างเพื่อดูจำนวนก้าวและพลังที่ตัวละครจะได้รับในแต่ละวัน</p>
+            <div class="goal-presets" role="group" aria-label="เลือกเวลาเดิน" data-i18n-aria="goal_presets_aria">
+              <button type="button" class="goal-preset" data-min="10"><b class="tnum" data-i18n="gl_10">10 นาที</b><span data-i18n="gl_easy">เริ่มต้นเบาๆ</span></button>
+              <button type="button" class="goal-preset active" data-min="15"><b class="tnum" data-i18n="gl_15">15 นาที</b><span data-i18n="gl_rec">แนะนำประจำวัน</span></button>
+              <button type="button" class="goal-preset" data-min="20"><b class="tnum" data-i18n="gl_20">20 นาที</b><span data-i18n="gl_fit">ฟิตเต็มที่</span></button>
+            </div>
+            <div class="goal-metrics">
+              <div class="goal-metric">
+                <small data-i18n="gl_steps_lbl">จำนวนก้าวโดยประมาณ</small>
+                <b class="tnum" id="goalStepsOut">~1,500 ก้าว</b>
+              </div>
+              <div class="goal-metric">
+                <small data-i18n="gl_xp_lbl">แต้มเติบโตตัวละคร</small>
+                <b class="tnum" id="goalXpOut">+120 XP</b>
+              </div>
+            </div>
+            <div class="lab-cta-row">
+              <a class="lab-btn" href="app.html#/step" data-i18n="gl_cta">เริ่มเดินตามเป้ารายวันนี้</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pane 3: Interactive 3-Step Pre-Walk Checklist with Live Meter -->
+        <div class="lab-pane" id="labPanePrep" role="tabpanel">
+          <div class="prep-visual">
+            <img class="prep-mascot" id="prepMascot" src="assets/character/greet.png" width="160" height="210" alt="ตัวละครเช็กความพร้อมก่อนเดิน" data-i18n-alt="alt_prep">
+            <div class="prep-meter" id="prepMeter" aria-hidden="true"><i id="prepMeterBar"></i></div>
+            <span class="prep-status tnum" id="prepStatus">ติ๊กแล้ว 0 / 3 ข้อ</span>
+          </div>
+          <div class="lab-info">
+            <h3 data-i18n="pr_h">เช็ก 3 ข้อสั้นๆ ก่อนก้าวออกจากบ้าน</h3>
+            <p data-i18n="pr_p">แตะติ๊กทีละข้อเพื่อให้เดินได้อย่างปลอดภัย สบายใจ และไม่พลาดทุกก้าวสำคัญ</p>
+            <div class="prep-list">
+              <button type="button" class="prep-item" role="checkbox" aria-checked="false" data-prep="0">
+                <span class="prep-box" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+                <span data-i18n="pr_1">สวมรองเท้าผ้าใบพื้นไม่ลื่น</span>
+              </button>
+              <button type="button" class="prep-item" role="checkbox" aria-checked="false" data-prep="1">
+                <span class="prep-box" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+                <span data-i18n="pr_2">จิบน้ำเปล่าและยืดข้อเท้า 1 นาที</span>
+              </button>
+              <button type="button" class="prep-item" role="checkbox" aria-checked="false" data-prep="2">
+                <span class="prep-box" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+                <span data-i18n="pr_3">พกมือถือไว้กับตัวเพื่อให้นับก้าว</span>
+              </button>
+            </div>
+            <div class="lab-cta-row">
+              <button type="button" class="lab-btn" id="prepWalkCta" data-modal="walk" data-i18n="pr_cta">ทดลองจับเวลาเดินเลย</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="dark-brand-card">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <div class="script" data-i18n="brand">ก้าวรวมใจ</div>
+        <p data-i18n="foot_card">ระบบชวนผู้สูงอายุเดินและดูแลสุขภาพ 3 มิติ (กาย ใจ และสังคม) ไม่ใช่เครื่องมือแพทย์</p>
+      </div>
+      <div>
+        <form class="sub-bar" id="feedbackForm" data-endpoint="" novalidate>
+          <div class="star-rating" id="starRating" role="radiogroup" aria-label="ให้คะแนนความประทับใจ" data-i18n-aria="star_group_aria">
+            <button type="button" class="star-btn" data-star="1" aria-label="1 ดาว" data-i18n-aria="star_1"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <button type="button" class="star-btn" data-star="2" aria-label="2 ดาว" data-i18n-aria="star_2"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <button type="button" class="star-btn" data-star="3" aria-label="3 ดาว" data-i18n-aria="star_3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <button type="button" class="star-btn" data-star="4" aria-label="4 ดาว" data-i18n-aria="star_4"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <button type="button" class="star-btn" data-star="5" aria-label="5 ดาว" data-i18n-aria="star_5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></button>
+            <span class="star-note" id="starNote" data-i18n="star_prompt">ให้คะแนนหน้าเว็บนี้</span>
+          </div>
+          <div class="sub-row">
+            <div class="sub-input-wrap">
+              <input type="text" id="fbInput" name="feedback" placeholder="พิมพ์ข้อเสนอแนะถึงทีมก้าวรวมใจ…" aria-label="ข้อเสนอแนะ" data-i18n-aria="fb_input_aria">
+              <div class="sub-err" id="fbErr" role="alert" aria-live="polite"></div>
+            </div>
+            <button type="submit" class="send-btn" id="sendFbBtn">
+              <svg class="ic-plane" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <svg class="ic-spin" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+              <svg class="ic-sent" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span id="sendFbText" data-i18n="send_fb">บันทึกความคิดเห็น</span>
+            </button>
+          </div>
+        </form>
+        <div class="foot-cols">
+          <div>
+            <h4 data-i18n="fc_1">เมนูหลัก</h4>
+            <a href="#heroSec" data-i18n="nav_home">หน้าแรก</a>
+            <a href="#story" data-i18n="nav_why">ทำไมต้องเดิน</a>
+            <a href="#features" data-i18n="nav_parts">3 ส่วนหลัก</a>
+            <a href="#steps" data-i18n="nav_steps">วิธีใช้ 3 ขั้น</a>
+          </div>
+          <div>
+            <h4 data-i18n="fc_2">เข้าใช้งานแอป</h4>
+            <a href="app.html#/step" data-i18n="c1_b">ลองจับเวลาเดิน</a>
+            <a href="app.html#/me" data-i18n="c2_b">แตะเล่นกับตัวละคร</a>
+            <a href="app.html#/guides" data-i18n="c4_b">ดูตัวอย่างท่าฝึก</a>
+            <a href="app.html#/team" data-i18n="c3_b">ส่งกำลังใจให้ก๊วน</a>
+          </div>
+          <div>
+            <h4 data-i18n="fc_3">อ้างอิงและความโปร่งใส</h4>
+            <a href="credits.html" data-i18n="nav_credits_full">แหล่งข้อมูลและเครดิต</a>
+            <a href="credits.html#privacy" data-i18n="fc_privacy">ความเป็นส่วนตัว</a>
+            <a href="app.html#/plan" data-i18n="fc_plan">แผนท่าประจำวัน</a>
+          </div>
+          <div class="mini-gal" aria-hidden="true">
+            <img src="assets/avatars/daeng.png" width="52" height="52" alt="">
+            <img src="assets/avatars/chai.png" width="52" height="52" alt="">
+            <img src="assets/avatars/boon.png" width="52" height="52" alt="">
+            <img src="assets/avatars/mee.png" width="52" height="52" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copy-line">
+      <span data-i18n="copy_l">ก้าวรวมใจ เพื่อสุขภาพผู้สูงอายุทุกวัน</span>
+      <span data-i18n="copy_r">ไม่ใช่เครื่องมือแพทย์ ตัวเลขในแอปเป็นข้อมูลตัวอย่าง รองรับโหมดมืดและ 2 ภาษา</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <button type="button" class="back-top" id="backTop" aria-label="เลื่อนกลับด้านบน" data-i18n-aria="back_top_aria">↑</button>
+  <button type="button" class="fab-walk" id="fabWalkBtn" data-modal="walk">
+    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+    <span data-i18n="fab_walk">ลองเดินเลย</span>
+  </button>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-msg" id="toastMsg"></span><span class="toast-bar" aria-hidden="true"><i></i></span></div>
+
+<script>
+const I18N = {
+  th: {
+    doc_title: 'ก้าวรวมใจ: แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ',
+    doc_desc: 'แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที พร้อมตัวละคร 3D โตได้ คลัง 32 ท่าบริหาร และก๊วนเพื่อนบ้าน',
+    skip_main: 'ข้ามไปเนื้อหา',
+    brand: 'ก้าวรวมใจ', brand_aria: 'หน้าแรก ก้าวรวมใจ', quick_nav_aria: 'เมนูด่วน',
+    menu_open_aria: 'เปิดเมนูนำทาง', menu_close_aria: 'ปิดเมนูนำทาง', main_nav_aria: 'เมนูหลัก',
+    theme_aria: 'สลับโหมดกลางวันและกลางคืน', theme_title: 'สลับโหมดมืดและโหมดสว่าง',
+    bell_aria: 'การแจ้งเตือนก๊วนบ้านสวน', lang_aria: 'สลับภาษา', lang_title: 'สลับภาษาไทยและอังกฤษ',
+    size_aria: 'ปรับขนาดตัวอักษร', motion_aria: 'เปิดหรือลดการเคลื่อนไหว', speak_aria: 'ฟังเสียงอ่านหน้านี้',
+    notif_region_aria: 'อัปเดตล่าสุด', collage_aria: 'ภาพตัวอย่างแอปและกิจกรรมก้าวรวมใจ',
+    cat_tabs_aria: 'กรองหมวดหมู่ฟีเจอร์', lab_tabs_aria: 'เครื่องมือดูแลสุขภาพ',
+    breath_orb_aria: 'เริ่มหรือหยุดฝึกหายใจ 4-4-4', goal_presets_aria: 'เลือกเวลาเดิน',
+    star_group_aria: 'ให้คะแนนความประทับใจ',
+    star_1: '1 ดาว', star_2: '2 ดาว', star_3: '3 ดาว', star_4: '4 ดาว', star_5: '5 ดาว',
+    fb_input_aria: 'ข้อเสนอแนะ', back_top_aria: 'เลื่อนกลับด้านบน',
+    alt_peek: 'ตัวละครก้าวรวมใจโบกมือทักทาย',
+    alt_couple: 'ผู้สูงอายุเดินออกกำลังกายคู่กันยามเช้า',
+    alt_app_step: 'หน้าแอปภารกิจเดิน 15 นาที',
+    alt_solo: 'คุณป้ายิ้มสดใสเดินออกกำลังกายในสวน',
+    alt_app_me: 'หน้าตัวละคร 3D โตได้',
+    alt_club: 'ก๊วนเพื่อนบ้านเดินด้วยกันในสวนสาธารณะ',
+    alt_greet: 'ตัวละครก้าวรวมใจทักทาย',
+    alt_happy: 'ตัวละครก้าวรวมใจดีใจ',
+    alt_main: 'ตัวละครก้าวรวมใจ',
+    alt_promo_buddy: 'ตัวละคร 3D โตได้',
+    alt_promo_guides: 'ออกกำลังกาย 32 ท่า',
+    alt_c1: 'ภารกิจเดินวันนี้', alt_c2: 'ตัวละครโตได้', alt_c3: 'ก๊วนบ้านสวน', alt_c4: 'คลัง 32 ท่า',
+    alt_prep: 'ตัวละครเช็กความพร้อมก่อนเดิน',
+    cap_step: 'เดินวันนี้ 15 นาที', cap_me: 'ตัวละครเลเวล 7',
+    cap_step_short: 'ภารกิจเดิน', cap_team_short: 'ก๊วนบ้านสวน',
+    nav_home: 'หน้าแรก', nav_app: 'แอป', nav_why: 'ทำไมต้องเดิน', nav_parts: '3 ส่วนหลัก', nav_steps: 'วิธีใช้ 3 ขั้น', nav_credits: 'เครดิต', nav_credits_full: 'แหล่งข้อมูลและเครดิต',
+    try_app: 'เข้าใช้งานแอป', a11y_tools: 'เครื่องมือช่วยอ่าน:', speak: 'ฟังเสียงอ่าน', stop_speak: 'หยุดอ่าน',
+    motion_on: 'โมชั่นปกติ', motion_off: 'ลดการเคลื่อนไหว', fab_walk: 'ลองเดินเลย', open_real: 'เปิดแอปตัวเต็ม',
+    notif_title: 'ความเคลื่อนไหวก๊วนบ้านสวน', notif_read: 'อ่านทั้งหมด',
+    copy_link: 'คัดลอกลิงก์ชวนเพื่อน', copied_lbl: 'คัดลอกแล้ว',
+    star_prompt: 'ให้คะแนนหน้าเว็บนี้', star_labels: ['ควรปรับปรุง', 'พอใช้ได้', 'ใช้งานง่ายดี', 'ชอบมากครับ', 'ยอดเยี่ยมเลย'],
+    fb_err: 'กรุณาพิมพ์ข้อความหรือแตะให้คะแนนดาวก่อนบันทึกครับ',
+    fb_unwired: 'โหมดต้นแบบ: บันทึกไว้ในเครื่องนี้เท่านั้น ยังไม่ได้ส่งขึ้นเซิร์ฟเวอร์',
+    notifs: [
+      { txt: 'ป้าแดง เดินครบ 18 นาทีเช้านี้แล้ว (1,944 ก้าว)', time: '5 นาทีที่แล้ว', unread: true },
+      { txt: 'ลุงชัย นัดเดินรอบสวนหมู่บ้านพรุ่งนี้ 07:00 น.', time: '28 นาทีที่แล้ว', unread: true },
+      { txt: 'คลัง 32 ท่าบริหารแบบคลิป 3D และรูปภาพ พร้อมใช้งานแล้ว', time: 'วันนี้', unread: true },
+    ],
+    hero_kicker: 'เพื่อสุขภาพผู้สูงอายุทุกวัน',
+    hero_h1: 'ก้าวรวมใจ',
+    hero_sub: 'แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที',
+    hero_cta_app: 'เริ่มต้นการใช้งาน', hero_cta_demo: 'เรียนรู้เพิ่มเติม',
+    hi_1: 'ลองจับเวลาเดิน', hi_2: 'ตัวละคร 3D โตได้', hi_3: 'คลัง 32 ท่า 3D', hi_4: 'ก๊วนเพื่อนบ้าน',
+    story_h2: 'ทำไมต้องเดินด้วยกันทุกวัน', story_lead: 'ออกแบบจากข้อมูลจริงของผู้สูงอายุไทย เชื่อมสุขภาพกาย ใจ และสังคมอย่างปลอดภัย',
+    stamp_top: '32 ท่า', stamp_sub: '3D และภาพ',
+    kpi_2: '1 ใน 3', kpi_4: '32 ท่า',
+    f1_h: 'เพียง 37.9% ที่เดินสม่ำเสมอ', f1_p: 'ผู้สูงอายุไทยเพียง 37.9% ออกกำลังกายประจำ (สนง.สถิติฯ 2567) เป้าหมายวันละ 15 นาทีช่วยให้เริ่มได้จริง',
+    f2_h: 'สูงสุด 1 ใน 3 โดดเดี่ยวทางสังคม', f2_p: 'องค์การอนามัยโลก (WHO 2568) ชี้ว่าการเดินกับเพื่อนบ้านช่วยลดความเหงาและเพิ่มความสม่ำเสมอได้ดีขึ้น',
+    rib_h: 'ก้าวรวมใจ 3 มิติสุขภาพ', rib_p1: 'ระบบดูแลสุขภาพผู้สูงอายุ 3 มิติ กาย ใจ และสังคม ที่เปลี่ยนการเดินธรรมดาในหมู่บ้านให้สนุกและอบอุ่น',
+    rib_p2: 'คัดกรองความพร้อมด้วยเกณฑ์ Par-Q+ และแบบประเมิน Steadi ปรับท่าตามสภาพร่างกายจริง พร้อมระบบพักฟื้นอัตโนมัติ',
+    f3_h: 'ก๊วนปิด ปลอดภัยจากมิจฉาชีพ', f3_p: 'จากคดีหลอกลวงออนไลน์ 121,921 คดีใน 4 เดือน ก้าวรวมใจจึงเป็นก๊วนปิดเฉพาะเพื่อนบ้านที่รู้จักกันเท่านั้น',
+    f4_h: 'คลัง 32 ท่าบริหาร 2 โหมด', f4_p: 'มีครบทั้งคลิป 3 มิติหมุนได้ 360° และรูปภาพพร้อมคำบรรยายทีละขั้น ปรับช้าลง 0.5× เพื่อทำตามอย่างมั่นใจ',
+    b1_h: 'ตัวละคร 3D โตได้', b1_p: 'เดินครบ 15 นาที ตัวละครโตขึ้นทีละขั้น หมุนดูรอบตัว 360° และสลับโหมด 2D หรือ 3D ได้ทันที', b1_cta: 'เปิดป๊อปอัพตัวละคร',
+    b2_h: 'คลัง 32 ท่าบริหาร', b2_p: 'อบอุ่นร่างกาย เสริมแรง ทรงตัว และท่านั่งพักฟื้น ดูได้ทั้งคลิป 3D และรูปภาพพร้อมเสียงอ่าน', b2_cta: 'ดูตัวอย่างคลัง 32 ท่า',
+    p_h2: '3 ส่วนหลักและคลังท่าออกกำลังกาย', p_lead: 'แตะที่แต่ละการ์ดเพื่อเปิดป๊อปอัพทดลองเล่น หรือกดเข้าใช้งานแอปจริงได้ทันที',
+    cat_all: 'ทั้งหมด (4)', cat_body: 'กายและก้าว', cat_mind: 'ใจและตัวละคร', cat_social: 'สังคมและก๊วน',
+    badge_rec: 'แนะนำ', badge_new: 'ใหม่',
+    c1_tag: 'วันละ 15 นาที', c1_h: 'ภารกิจเดินและสุขภาพ', c1_m: 'นับก้าวด้วยมือถือ พร้อมกราฟ 7 วัน', c1_b: 'ลองจับเวลาเดิน',
+    c2_tag: 'หมุนดูได้ 360°', c2_h: 'ตัวละคร 3D โตได้', c2_m: 'เลเวล 7 นักเดินประจำ', c2_b: 'แตะเล่นกับตัวละคร',
+    c3_tag: 'ก๊วนปิดปลอดภัย', c3_h: 'ก๊วนเพื่อนบ้านสวน', c3_m: 'สมาชิก 5 คน อันดับ 1&nbsp;ตำบล', c3_b: 'ส่งกำลังใจให้ก๊วน',
+    c4_tag: 'มีเสียงพากย์ไทย', c4_h: 'คลังท่า 32 ท่า (3D และภาพ)', c4_m: 'ครบ 6 หมวด ใช้งานฟรี', c4_b: 'ดูตัวอย่างท่าฝึก',
+    seal_s: 'ใช้งานทันที', seal_b: 'ฟรี 100%', st_h: 'เริ่มต้นดูแลสุขภาพง่ายใน 3 ขั้นตอน',
+    st_1: 'เปิดแอปเช็กความพร้อมร่างกาย และดูแผนท่าประจำวัน', st_2: 'ออกไปเดิน 15 นาที หรือทำตามคลิปแอนิเมชัน 3D ครบ 32 ท่า', st_3: 'ดูตัวละครเติบโตทีละขั้น และส่งกำลังใจให้เพื่อนในก๊วน', st_cta: 'ลองป๊อปอัพจับเวลาเดิน',
+    lab_h2: 'ลองเล่นเครื่องมือดูแลสุขภาพวันนี้', lab_lead: 'แตะสลับโหมดด้านล่างเพื่อลองฝึกหายใจ คำนวณก้าวเดิน และเช็กความพร้อมก่อนออกเดินได้ทันที',
+    lab_t1: 'ฝึกหายใจ 4-4-4', lab_t2: 'คำนวณเป้าเดิน', lab_t3: 'เช็กพร้อมก่อนเดิน',
+    br_ready: 'พร้อมฝึกหายใจ', br_idle_hint: 'แตะวงกลมหรือปุ่มเพื่อเริ่ม', br_h: 'ฝึกหายใจผ่อนคลาย <span class="nowrap">4&#8209;4&#8209;4</span> ก่อนเริ่มเดิน', br_p: 'หายใจเข้าลึกๆ ช้าๆ ช่วยให้ชีพจรผ่อนคลาย เลือดไหลเวียนดี และลดอาการเหนื่อยหอบระหว่างเดิน',
+    br_sec4: '4 วิ', br_in: 'หายใจเข้า', br_hold: 'กลั้นเบาๆ', br_out: 'หายใจออก', br_start: 'เริ่มฝึกหายใจ', br_stop: 'หยุดพักก่อน',
+    gl_h: 'เลือกเวลาเดินที่สบายสำหรับวันนี้', gl_p: 'ลองแตะเลือกเป้าหมายด้านล่างเพื่อดูจำนวนก้าวและพลังที่ตัวละครจะได้รับในแต่ละวัน',
+    gl_10: '10 นาที', gl_15: '15 นาที', gl_20: '20 นาที',
+    gl_easy: 'เริ่มต้นเบาๆ', gl_rec: 'แนะนำประจำวัน', gl_fit: 'ฟิตเต็มที่',
+    gl_steps_lbl: 'จำนวนก้าวโดยประมาณ', gl_xp_lbl: 'แต้มเติบโตตัวละคร', gl_cta: 'เริ่มเดินตามเป้ารายวันนี้',
+    pr_h: 'เช็ก 3 ข้อสั้นๆ ก่อนก้าวออกจากบ้าน', pr_p: 'แตะติ๊กทีละข้อเพื่อให้เดินได้อย่างปลอดภัย สบายใจ และไม่พลาดทุกก้าวสำคัญ',
+    pr_1: 'สวมรองเท้าผ้าใบพื้นไม่ลื่น', pr_2: 'จิบน้ำเปล่าและยืดข้อเท้า 1 นาที', pr_3: 'พกมือถือไว้กับตัวเพื่อให้นับก้าว',
+    pr_cta: 'ทดลองจับเวลาเดินเลย',
+    foot_card: 'ระบบชวนผู้สูงอายุเดินและดูแลสุขภาพ 3 มิติ (กาย ใจ และสังคม) ไม่ใช่เครื่องมือแพทย์',
+    send_fb: 'บันทึกความคิดเห็น', fc_1: 'เมนูหลัก', fc_2: 'เข้าใช้งานแอป', fc_3: 'อ้างอิงและความโปร่งใส', fc_privacy: 'ความเป็นส่วนตัว', fc_plan: 'แผนท่าประจำวัน',
+    copy_l: 'ก้าวรวมใจ เพื่อสุขภาพผู้สูงอายุทุกวัน', copy_r: 'ไม่ใช่เครื่องมือแพทย์ ตัวเลขในแอปเป็นข้อมูลตัวอย่าง รองรับโหมดมืดและ 2 ภาษา',
+    fb_ph: 'พิมพ์ข้อเสนอแนะถึงทีมก้าวรวมใจ…',
+    sizes: ['ปกติ', 'ใหญ่', 'ใหญ่มาก'],
+    speech: 'ก้าวรวมใจ เพื่อสุขภาพผู้สูงอายุทุกวัน แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที พร้อมตัวละคร 3 มิติโตได้ และคลัง 32 ท่าบริหาร',
+  },
+  en: {
+    doc_title: 'Kaoruamjai: Senior Walking and Wellness App',
+    doc_desc: 'Step-counting and wellness app for older adults with large buttons, a growing 3D buddy, 32 guided 3D exercises, and trusted neighborhood walking clubs.',
+    skip_main: 'Skip to main content',
+    brand: 'Kaoruamjai', brand_aria: 'Kaoruamjai Home', quick_nav_aria: 'Quick navigation',
+    menu_open_aria: 'Open navigation menu', menu_close_aria: 'Close navigation menu', main_nav_aria: 'Main navigation',
+    theme_aria: 'Toggle dark and light theme', theme_title: 'Switch dark and light mode',
+    bell_aria: 'Baan Suan club notifications', lang_aria: 'Switch language', lang_title: 'Switch Thai and English',
+    size_aria: 'Adjust text size', motion_aria: 'Toggle reduced motion', speak_aria: 'Read page aloud',
+    notif_region_aria: 'Latest club updates', collage_aria: 'App previews and senior walking photos',
+    cat_tabs_aria: 'Filter feature categories', lab_tabs_aria: 'Daily wellness tools',
+    breath_orb_aria: 'Start or pause 4-4-4 breathing guide', goal_presets_aria: 'Choose walking duration',
+    star_group_aria: 'Rate this homepage',
+    star_1: '1 star', star_2: '2 stars', star_3: '3 stars', star_4: '4 stars', star_5: '5 stars',
+    fb_input_aria: 'Feedback message', back_top_aria: 'Scroll back to top',
+    alt_peek: 'Kaoruamjai buddy waving hello',
+    alt_couple: 'Senior couple enjoying a morning walk',
+    alt_app_step: '15-minute daily walk app screen',
+    alt_solo: 'Smiling older adult walking in the park',
+    alt_app_me: '3D growing buddy screen',
+    alt_club: 'Neighborhood walking club in the park',
+    alt_greet: 'Kaoruamjai buddy greeting',
+    alt_happy: 'Kaoruamjai buddy cheering',
+    alt_main: 'Kaoruamjai companion',
+    alt_promo_buddy: 'Growing 3D buddy',
+    alt_promo_guides: '32 guided exercises',
+    alt_c1: 'Daily walk mission screen', alt_c2: 'Growing 3D buddy', alt_c3: 'Baan Suan club screen', alt_c4: '32 exercise guides',
+    alt_prep: 'Buddy checking pre-walk readiness',
+    cap_step: '15-Min Daily Walk', cap_me: 'Level 7 Growing Buddy',
+    cap_step_short: 'Walk & Steps', cap_team_short: 'Baan Suan Club',
+    nav_home: 'Home', nav_app: 'App', nav_why: 'Why Walk', nav_parts: '3 Pillars', nav_steps: '3 Steps', nav_credits: 'Credits', nav_credits_full: 'Sources and Credits',
+    try_app: 'Open App', a11y_tools: 'Reading Tools:', speak: 'Read Aloud', stop_speak: 'Stop',
+    motion_on: 'Motion On', motion_off: 'Reduced Motion', fab_walk: 'Try Walk', open_real: 'Open Full App',
+    notif_title: 'Baan Suan Club Alerts', notif_read: 'Mark all read',
+    copy_link: 'Copy Invite Link', copied_lbl: 'Copied',
+    star_prompt: 'Rate this homepage', star_labels: ['Needs work', 'Fair', 'Helpful', 'Really like it', 'Great'],
+    fb_err: 'Enter a short note or select a star rating first.',
+    fb_unwired: 'Prototype preview: note kept in this browser only, not sent to a server yet.',
+    notifs: [
+      { txt: 'Auntie Daeng finished an 18-min morning walk (1,944 steps)', time: '5 min ago', unread: true },
+      { txt: 'Uncle Chai invited the club for a 7:00 AM park walk', time: '28 min ago', unread: true },
+      { txt: 'All 32 guided 3D and illustrated exercises are ready to explore', time: 'Today', unread: true },
+    ],
+    hero_kicker: 'Everyday Senior Wellness',
+    hero_h1: 'Kaoruamjai',
+    hero_sub: 'Step-counting and wellness app for older adults with clear text and large buttons. Just carry your phone and start walking.',
+    hero_cta_app: 'Get Started', hero_cta_demo: 'Learn More',
+    hi_1: 'Walk Timer', hi_2: '3D Growing Buddy', hi_3: '32 3D Exercises', hi_4: 'Trusted Neighbors',
+    story_h2: 'Why Walk Together Every Day', story_lead: 'Grounded in real senior health data to connect Body, Mind, and Community safely.',
+    stamp_top: '32 Moves', stamp_sub: '3D and Guides',
+    kpi_2: '1 in 3', kpi_4: '32 Moves',
+    f1_h: 'Only 37.9% Exercise Regularly', f1_p: 'Thailand NSO (2024) reports just 37.9% of older adults exercise consistently. A gentle 15-minute daily walk builds lasting habits.',
+    f2_h: 'Up to 1 in 3 Feel Isolated', f2_p: 'WHO (2025) highlights that walking with trusted neighbors eases loneliness and keeps seniors active far longer.',
+    rib_h: 'Kaoruamjai 3 Pillars', rib_p1: 'A holistic Body, Mind, and Social wellness companion turning morning neighborhood walks into a warm daily ritual.',
+    rib_p2: 'Informed by Par-Q+ and Steadi safety guidelines with automatic recovery pacing whenever you need rest.',
+    f3_h: 'Closed, Scam-Safe Circles', f3_p: 'With 121,921 online fraud cases reported in 4 months, our walking clubs stay strictly invite-only for trusted neighbors.',
+    f4_h: '32 Exercises in Dual Modes', f4_p: 'Every exercise includes a 360° 3D motion guide (with 0.5× slow speed) and step-by-step illustrated guides with voice cues.',
+    b1_h: '3D Buddy Grows With You', b1_p: 'Finish your 15-minute walk to level up your 3D buddy, rotate 360°, or switch between 2D and 3D anytime.', b1_cta: 'Open Buddy Popup',
+    b2_h: '32 Guided Exercises', b2_p: 'Warm-up, strength, balance, and seated recovery with 3D motion guides and clear step illustrations.', b2_cta: 'Preview 32 Guides',
+    p_h2: '3 Core Pillars and Exercise Library', p_lead: 'Tap any card to open its interactive popup or jump into the live app.',
+    cat_all: 'All (4)', cat_body: 'Body and Steps', cat_mind: 'Mind and Buddy', cat_social: 'Social and Club',
+    badge_rec: 'Featured', badge_new: 'New',
+    c1_tag: '15 Min Daily', c1_h: 'Daily Walk and Vitals', c1_m: 'Phone step counter and 7-day chart', c1_b: 'Try Walk Timer',
+    c2_tag: '360° 3D View', c2_h: '3D Growing Character', c2_m: 'Level 7 Regular Walker', c2_b: 'Play With Buddy',
+    c3_tag: 'Private and Safe', c3_h: 'Baan Suan Walking Club', c3_m: '5 Neighbors, District&nbsp;#1', c3_b: 'Cheer Neighbors',
+    c4_tag: 'Thai Voice Guide', c4_h: '32 Exercise Guides (3D)', c4_m: 'All 6 Categories, Free', c4_b: 'Preview Exercises',
+    seal_s: 'Ready Now', seal_b: '100% Free', st_h: 'Start Your Healthy Habit in 3 Easy Steps',
+    st_1: 'Check daily readiness and view your tailored exercise plan', st_2: 'Walk for 15 minutes or follow along with 32 3D exercise guides', st_3: 'Watch your buddy grow and cheer on your neighborhood club', st_cta: 'Try Walk Popup',
+    lab_h2: 'Try Today’s Wellness Tools', lab_lead: 'Switch tabs below to practice guided breathing, estimate your daily steps, and run a quick pre-walk check.',
+    lab_t1: '4-4-4 Breathing', lab_t2: 'Walk Goal Estimator', lab_t3: 'Pre-Walk Check',
+    br_ready: 'Ready to Breathe', br_idle_hint: 'Tap circle or button to begin', br_h: 'Calm <span class="nowrap">4&#8209;4&#8209;4</span> Breathing Before Your Walk', br_p: 'Slow deep breaths relax your heart rate, boost circulation, and keep your morning walk comfortable.',
+    br_sec4: '4s', br_in: 'Inhale', br_hold: 'Gentle Hold', br_out: 'Exhale', br_start: 'Start Breathing', br_stop: 'Pause',
+    gl_h: 'Choose a Comfortable Walk Goal Today', gl_p: 'Tap any duration below to see estimated steps and buddy XP earned.',
+    gl_10: '10 min', gl_15: '15 min', gl_20: '20 min',
+    gl_easy: 'Gentle Start', gl_rec: 'Daily Goal', gl_fit: 'Active Boost',
+    gl_steps_lbl: 'Estimated Steps', gl_xp_lbl: 'Buddy Growth XP', gl_cta: 'Start Today’s Walk',
+    pr_h: 'Quick 3-Point Pre-Walk Check', pr_p: 'Tap each item before heading out for a safe, joyful walk.',
+    pr_1: 'Wear non-slip walking shoes', pr_2: 'Sip water and warm up ankles', pr_3: 'Carry your phone to count steps',
+    pr_cta: 'Try Walk Timer Now',
+    foot_card: 'Senior holistic walking and wellness system (Body, Mind, and Social). Not a medical device.',
+    send_fb: 'Save Note Locally', fc_1: 'Sections', fc_2: 'Live App', fc_3: 'Sources and Privacy', fc_privacy: 'Privacy Policy', fc_plan: 'Daily Plan',
+    copy_l: 'Kaoruamjai: Everyday Senior Wellness', copy_r: 'Not a medical device. Sample data. Dark Mode and Bilingual.',
+    fb_ph: 'Share feedback with the Kaoruamjai team…',
+    sizes: ['Normal', 'Large', 'X-Large'],
+    speech: 'Kaoruamjai, everyday senior wellness. Step-counting and wellness app for older adults with large buttons, growing 3D buddy, trusted neighborhood club, and 32 guided 3D exercises.',
+  },
+};
+
+const SIZE_LIST = ['m', 'l', 'xl'];
+function readPrefsSnapshot() {
+  if (window.__kjPrefs && typeof window.__kjPrefs.get === 'function') {
+    const p = window.__kjPrefs.get();
+    return {
+      lang: p.lang === 'en' ? 'en' : 'th',
+      theme: p.theme === 'light' ? 'light' : 'dark',
+      sizeIdx: Math.max(0, SIZE_LIST.indexOf(p.size)),
+      reducedMotion: !p.motion,
+    };
+  }
+  const urlParams = new URLSearchParams(location.search);
+  return {
+    lang: (urlParams.get('lang') || localStorage.getItem('kj_lang')) === 'en' ? 'en' : 'th',
+    theme: (urlParams.get('theme') || localStorage.getItem('kj_theme')) === 'light' ? 'light' : 'dark',
+    sizeIdx: Number(localStorage.getItem('kj_size') || 0) % 3,
+    reducedMotion: localStorage.getItem('kj_motion') === 'reduced' || window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  };
+}
+let { lang, theme, sizeIdx, reducedMotion } = readPrefsSnapshot();
+let speaking = false;
+let toastTimer = null;
+let walkInterval = null;
+let walkSec = 0;
+let fbErrState = '';
+
+/* ---------- Calm Kinetic Scroll Reveal + Stat Count-Up ---------- */
+const revealEls = [...document.querySelectorAll('[data-reveal]')];
+const countEls = [...document.querySelectorAll('[data-count-to]')];
+let revealArmed = false;
+
+function runCountUp(el) {
+  if (reducedMotion || el.dataset.counted === '1') return;
+  el.dataset.counted = '1';
+  const to = Number(el.dataset.countTo || 0);
+  const dec = Number(el.dataset.countDecimals || 0);
+  const suf = el.dataset.countSuffix || '';
+  const t0 = performance.now();
+  const dur = 640;
+  function frame(now) {
+    const p = Math.min(1, (now - t0) / dur);
+    const eased = 1 - Math.pow(1 - p, 3);
+    const val = to * eased;
+    el.textContent = (dec > 0 ? val.toFixed(dec) : Math.round(val).toLocaleString()) + suf;
+    if (p < 1) requestAnimationFrame(frame);
+    else el.textContent = (dec > 0 ? to.toFixed(dec) : to.toLocaleString()) + suf;
+  }
+  requestAnimationFrame(frame);
+}
+
+function armReveal() {
+  if (revealArmed || window.scrollY < 24) return;
+  revealArmed = true;
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      if (entry.target.hasAttribute('data-count-to')) {
+        runCountUp(entry.target);
+      } else {
+        entry.target.classList.add('is-in');
+      }
+      io.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
+  revealEls.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top > window.innerHeight * 0.72) io.observe(el);
+  });
+  countEls.forEach((el) => io.observe(el));
+}
+window.addEventListener('scroll', armReveal, { passive: true });
+
+/* ---------- Silky Pointer Sheen on Cards ---------- */
+if (window.matchMedia('(hover: hover)').matches) {
+  document.querySelectorAll('.sheen-surface').forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      if (reducedMotion) return;
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${Math.round(e.clientX - r.left)}px`);
+      card.style.setProperty('--my', `${Math.round(e.clientY - r.top)}px`);
+    });
+  });
+}
+
+const toastEl = document.getElementById('toast');
+const toastMsgEl = document.getElementById('toastMsg');
+function showToast(msg) {
+  toastMsgEl.textContent = msg;
+  toastEl.classList.remove('on');
+  void toastEl.offsetWidth;
+  toastEl.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('on'), 2600);
+}
+toastEl.onclick = () => { clearTimeout(toastTimer); toastEl.classList.remove('on'); };
+
+const modalBackdrop = document.getElementById('modalBackdrop');
+const modalBox = document.getElementById('modalBox');
+let lastTrigger = null;
+
+function closeModal() {
+  clearInterval(walkInterval);
+  walkInterval = null;
+  modalBackdrop.classList.remove('open');
+  document.body.classList.remove('modal-open');
+  if (lastTrigger && lastTrigger.focus) setTimeout(() => lastTrigger.focus(), 40);
+}
+
+function openModal(kind, triggerEl) {
+  lastTrigger = triggerEl || document.activeElement;
+  clearInterval(walkInterval);
+  const isEn = lang === 'en';
+  const closeLbl = isEn ? 'Close' : 'ปิด';
+  let html = '';
+
+  if (kind === 'walk') {
+    walkSec = 0;
+    html = `
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">${isEn ? '15-Minute Morning Walk' : 'ภารกิจเดินต่อเนื่อง 15 นาที'}</h3>
+        <button type="button" class="modal-close" id="mClose" aria-label="${closeLbl}">✕</button>
+      </div>
+      <div class="modal-stage">
+        <img class="modal-char" src="assets/character/run.png" width="120" height="144" alt="${isEn ? 'Kaoruamjai buddy walking' : 'ตัวละครกำลังเดิน'}">
+        <div class="modal-timer tnum" id="mWalkTime">00:00</div>
+        <div class="modal-sub tnum" id="mWalkSteps">${isEn ? '+0 steps, steady rhythm' : '+0 ก้าว จังหวะเดินสม่ำเสมอดีมาก'}</div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="m-btn primary" id="mWalkDone">${isEn ? 'Finish (+120 XP)' : 'จบการเดิน (+120 แต้ม)'}</button>
+        <a class="m-btn secondary" href="app.html#/walk">${isEn ? 'Open 3D Walk' : 'เปิดหน้าเดิน 3D จริง'}</a>
+      </div>`;
+  } else if (kind === 'buddy') {
+    html = `
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">${isEn ? 'Tap Buddy to Cheer' : 'แตะตัวละครเพื่อเปลี่ยนท่า'}</h3>
+        <button type="button" class="modal-close" id="mClose" aria-label="${closeLbl}">✕</button>
+      </div>
+      <div class="modal-stage">
+        <img class="modal-char" id="mBuddyImg" src="assets/character/happy.png" width="120" height="144" alt="${isEn ? 'Kaoruamjai 3D buddy' : 'ตัวละครก้าวรวมใจ'}">
+        <p class="modal-sub" id="mBuddySay">${isEn ? '“Ready for our morning walk.”' : '“สวัสดีครับป้าแดง วันนี้อากาศดีมาก”'}</p>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="m-btn primary" id="mPokeBtn">${isEn ? 'Switch Pose' : 'ลองเปลี่ยนท่าตัวละคร'}</button>
+        <a class="m-btn secondary" href="app.html#/me">${isEn ? 'Open 360° 3D View' : 'หมุน 360° ในแอปจริง'}</a>
+      </div>`;
+  } else if (kind === 'guides') {
+    html = `
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">${isEn ? 'Sit-to-Stand Balance Demo' : 'ตัวอย่าง: ท่าลุก-นั่งเก้าอี้'}</h3>
+        <button type="button" class="modal-close" id="mClose" aria-label="${closeLbl}">✕</button>
+      </div>
+      <div class="modal-stage">
+        <img class="modal-char" src="assets/character/main.png" width="120" height="144" alt="${isEn ? 'Exercise demonstration' : 'สาธิตท่าออกกำลังกาย'}">
+        <p class="modal-sub">${isEn ? '1. Sit near front edge. 2. Lean slightly and stand. 3. Sit down slowly (0.5× slow mode supported).' : '1. นั่งค่อนมาข้างหน้า 2. โน้มตัวเล็กน้อยแล้วยืนขึ้นช้าๆ 3. ค่อยๆ หย่อนตัวนั่งลง (รองรับช้า 0.5×)'}</p>
+      </div>
+      <div class="modal-actions">
+        <a class="m-btn primary" href="app.html#/guides">${isEn ? 'Open All 32 3D Guides' : 'เปิดคลังครบ 32 ท่า'}</a>
+        <button type="button" class="m-btn secondary" id="mClose2">${closeLbl}</button>
+      </div>`;
+  } else {
+    html = `
+      <div class="modal-head">
+        <h3 class="modal-title" id="modalTitle">${isEn ? 'Baan Suan Club (5 Neighbors)' : 'ก๊วนบ้านสวน (5 คน)'}</h3>
+        <button type="button" class="modal-close" id="mClose" aria-label="${closeLbl}">✕</button>
+      </div>
+      <div class="modal-stage">
+        <div class="club-av-stack modal-av-stack">
+          <img src="assets/avatars/daeng.png" width="44" height="44" alt="${isEn ? 'Auntie Daeng' : 'ป้าแดง'}">
+          <img src="assets/avatars/chai.png" width="44" height="44" alt="${isEn ? 'Uncle Chai' : 'ลุงชัย'}">
+          <img src="assets/avatars/boon.png" width="44" height="44" alt="${isEn ? 'Grandma Boon' : 'ยายบุญ'}">
+          <img src="assets/avatars/ngam.png" width="44" height="44" alt="${isEn ? 'Auntie Ngam' : 'ป้างาม'}">
+          <img src="assets/avatars/mee.png" width="44" height="44" alt="${isEn ? 'Grandpa Mee' : 'ตามี'}">
+        </div>
+        <p class="modal-sub">${isEn ? 'All 5 neighbors finished today’s walk. Send a warm cheer to keep everyone active.' : 'เพื่อนในก๊วนเดินครบเป้าวันนี้แล้ว 5/5 คน ส่งกำลังใจให้เพื่อนบ้านกันเลย'}</p>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="m-btn primary" id="mCheerAll">${isEn ? 'Send Cheer to Club' : 'ส่งกำลังใจให้ทั้งก๊วน'}</button>
+        <a class="m-btn secondary" href="app.html#/team">${isEn ? 'Open Club' : 'เปิดหน้าก๊วนจริง'}</a>
+      </div>`;
+  }
+
+  modalBox.innerHTML = html;
+  modalBackdrop.classList.add('open');
+  document.body.classList.add('modal-open');
+  const closeBtn = document.getElementById('mClose');
+  closeBtn.onclick = closeModal;
+  const c2 = document.getElementById('mClose2');
+  if (c2) c2.onclick = closeModal;
+  requestAnimationFrame(() => closeBtn.focus());
+
+  if (kind === 'walk') {
+    walkInterval = setInterval(() => {
+      walkSec += 1;
+      const mm = String(Math.floor(walkSec / 60)).padStart(2, '0');
+      const ss = String(walkSec % 60).padStart(2, '0');
+      const t = document.getElementById('mWalkTime');
+      const st = document.getElementById('mWalkSteps');
+      if (t) t.textContent = `${mm}:${ss}`;
+      if (st) st.textContent = isEn ? `+${walkSec * 2} steps, steady rhythm` : `+${walkSec * 2} ก้าว จังหวะเดินสม่ำเสมอดีมาก`;
+    }, 1000);
+    document.getElementById('mWalkDone').onclick = () => {
+      const steps = Math.max(20, walkSec * 2);
+      closeModal();
+      showToast(isEn ? `Demo logged +${steps} steps and +120 XP` : `บันทึกตัวอย่าง +${steps} ก้าว และรับ +120 แต้มแล้ว`);
+    };
+  }
+  if (kind === 'buddy') {
+    const poses = [
+      ['assets/character/greet.png', isEn ? '“Good morning. Let’s stretch.”' : '“สวัสดีตอนเช้าครับ พร้อมยืดเส้นกัน”'],
+      ['assets/character/run.png', isEn ? '“15 minutes goes by fast together.”' : '“เดินด้วยกันแป๊บเดียวก็ครบ 15 นาที”'],
+      ['assets/character/main.png', isEn ? '“Level 7 proud walker.”' : '“เก่งมากครับ นักเดินประจำเลเวล 7”'],
+      ['assets/character/happy.png', isEn ? '“Ready for our morning walk.”' : '“สวัสดีครับป้าแดง วันนี้อากาศดีมาก”'],
+    ];
+    let pi = 0;
+    const poke = () => {
+      const img = document.getElementById('mBuddyImg');
+      const say = document.getElementById('mBuddySay');
+      const [src, txt] = poses[pi++ % poses.length];
+      img.src = src;
+      say.textContent = txt;
+      if (!reducedMotion) {
+        img.style.transform = 'translateY(-8px) scale(1.04)';
+        setTimeout(() => { img.style.transform = ''; }, 240);
+      }
+    };
+    document.getElementById('mPokeBtn').onclick = poke;
+    document.getElementById('mBuddyImg').onclick = poke;
+  }
+  if (kind === 'club') {
+    document.getElementById('mCheerAll').onclick = () => {
+      closeModal();
+      showToast(isEn ? 'Demo cheer shared with all 5 neighbors' : 'ส่งกำลังใจตัวอย่างให้เพื่อนบ้านทั้ง 5 คนแล้ว');
+    };
+  }
+}
+
+modalBackdrop.onclick = (e) => { if (e.target === modalBackdrop) closeModal(); };
+document.addEventListener('keydown', (e) => {
+  if (!modalBackdrop.classList.contains('open')) return;
+  if (e.key === 'Escape') { closeModal(); return; }
+  if (e.key === 'Tab') {
+    const focusables = [...modalBox.querySelectorAll('button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')];
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+});
+
+const SPEAK_SVG = '<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+const STOP_SVG = '<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>';
+
+let notifUnread = [true, true, true];
+function renderNotifs() {
+  const dict = I18N[lang];
+  const list = document.getElementById('notifList');
+  const badge = document.getElementById('bellBadge');
+  const count = notifUnread.filter(Boolean).length;
+  badge.textContent = String(count);
+  badge.classList.toggle('is-zero', count === 0);
+  list.innerHTML = dict.notifs.map((n, i) => `
+    <li>
+      <button type="button" class="notif-item ${notifUnread[i] ? 'unread' : ''}" data-ni="${i}">
+        <span class="notif-txt">${n.txt}<span class="notif-time">${n.time}</span></span>
+      </button>
+    </li>`).join('');
+  list.querySelectorAll('[data-ni]').forEach((btn) => {
+    btn.onclick = () => {
+      notifUnread[Number(btn.dataset.ni)] = false;
+      renderNotifs();
+    };
+  });
+}
+
+const bellBtn = document.getElementById('bellBtn');
+const notifPop = document.getElementById('notifPop');
+let notifTrigger = null;
+bellBtn.onclick = (e) => {
+  e.stopPropagation();
+  const isOpen = notifPop.classList.toggle('open');
+  bellBtn.setAttribute('aria-expanded', String(isOpen));
+  if (isOpen) {
+    const navBtn = document.getElementById('navMenuBtn');
+    const bellVisible = bellBtn.getClientRects().length > 0 && getComputedStyle(bellBtn).visibility !== 'hidden';
+    notifTrigger = bellVisible ? bellBtn : navBtn;
+    if (typeof setNavMenu === 'function') setNavMenu(false);
+  }
+  bellBtn.classList.remove('ringing');
+  void bellBtn.offsetWidth;
+  bellBtn.classList.add('ringing');
+};
+document.getElementById('notifMarkAll').onclick = () => {
+  notifUnread = notifUnread.map(() => false);
+  renderNotifs();
+};
+document.addEventListener('click', (e) => {
+  if (notifPop.classList.contains('open') && !e.target.closest('#notifPop') && !e.target.closest('#bellBtn')) {
+    notifPop.classList.remove('open');
+    bellBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
+/* ---------- Maven Clip-Path Sliding Pill Indicator (Zero Corner Distortion) ---------- */
+function syncGlidePill(trackId, indId, tabSelector) {
+  const track = document.getElementById(trackId);
+  const ind = document.getElementById(indId);
+  const active = track?.querySelector(`${tabSelector}.active`);
+  const first = track?.querySelector(tabSelector);
+  if (!track || !ind || !active || !first) return;
+  const wrapped = track.scrollHeight > first.offsetHeight + 18;
+  track.classList.toggle('has-glide', !wrapped);
+  if (wrapped) return;
+  const left = Math.max(4, active.offsetLeft);
+  const right = Math.max(4, track.clientWidth - (active.offsetLeft + active.offsetWidth));
+  ind.style.clipPath = `inset(4px ${right}px 4px ${left}px round 999px)`;
+}
+function positionCatIndicator() {
+  syncGlidePill('catTabs', 'catIndicator', '.cat-tab');
+  syncGlidePill('labTabs', 'labIndicator', '.lab-tab');
+}
+
+let copyTimer = null;
+document.getElementById('copyLinkBtn').onclick = () => {
+  const url = 'https://phaskrsaysen3-eng.github.io/kaoruamjai-02-beta/';
+  const finish = () => {
+    const btn = document.getElementById('copyLinkBtn');
+    const txt = document.getElementById('copyLinkText');
+    btn.classList.add('copied');
+    txt.textContent = I18N[lang].copied_lbl;
+    showToast(lang === 'en' ? 'Invite link copied to clipboard' : 'คัดลอกลิงก์ชวนเพื่อนเดินเรียบร้อยแล้ว');
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
+      btn.classList.remove('copied');
+      txt.textContent = I18N[lang].copy_link;
+    }, 2200);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(finish).catch(finish);
+  } else {
+    finish();
+  }
+};
+
+/* ---------- Interactive Daily Wellness Playground ---------- */
+const labTabs = [...document.querySelectorAll('.lab-tab')];
+const labPanes = {
+  breath: document.getElementById('labPaneBreath'),
+  goal: document.getElementById('labPaneGoal'),
+  prep: document.getElementById('labPanePrep'),
+};
+labTabs.forEach((tab) => {
+  tab.onclick = () => {
+    const key = tab.dataset.lab;
+    if (key !== 'breath' && breathRunning) toggleBreathing();
+    labTabs.forEach((t) => {
+      const on = t === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', String(on));
+    });
+    Object.entries(labPanes).forEach(([k, el]) => { if (el) el.classList.toggle('active', k === key); });
+    positionCatIndicator();
+  };
+});
+
+// 1. Concentric Guided 4-4-4 Breathing with Live Countdown Arc & Cycle Count
+let breathTimer = null;
+let breathRunning = false;
+let breathIdx = 0;
+let breathCount = 4;
+let breathRounds = 0;
+let prevBreathCount = 4;
+const BREATH_PHASES = ['in', 'hold', 'out'];
+function renderBreathUI(isResetFrame = false) {
+  const dict = I18N[lang];
+  const wrap = document.getElementById('breathOrbWrap');
+  const secEl = document.getElementById('breathSec');
+  const phEl = document.getElementById('breathPhase');
+  const btn = document.getElementById('breathToggleBtn');
+  const arc = document.getElementById('breathArcFg');
+  const cyc = document.getElementById('breathCycle');
+  if (!wrap || !secEl || !phEl || !btn) return;
+  const phase = breathRunning ? BREATH_PHASES[breathIdx] : 'idle';
+  wrap.dataset.phase = phase;
+  secEl.textContent = String(breathCount);
+  phEl.textContent = !breathRunning ? dict.br_ready : (phase === 'in' ? dict.br_in : phase === 'hold' ? dict.br_hold : dict.br_out);
+  btn.textContent = breathRunning ? dict.br_stop : dict.br_start;
+  if (arc) {
+    const progress = breathRunning ? ((4 - breathCount + 1) / 4) : 0;
+    const targetOffset = String(Math.round(565 * (1 - progress)));
+    if (isResetFrame && breathRunning) {
+      arc.style.transition = 'none';
+      arc.style.strokeDashoffset = '565';
+      void arc.getBoundingClientRect();
+      arc.style.transition = '';
+    }
+    arc.style.strokeDashoffset = targetOffset;
+  }
+  if (cyc) {
+    cyc.textContent = !breathRunning
+      ? dict.br_idle_hint
+      : (lang === 'en' ? `Cycle ${breathRounds + 1}` : `กำลังฝึกรอบที่ ${breathRounds + 1}`);
+  }
+  document.getElementById('brStepIn')?.classList.toggle('lit', phase === 'in');
+  document.getElementById('brStepHold')?.classList.toggle('lit', phase === 'hold');
+  document.getElementById('brStepOut')?.classList.toggle('lit', phase === 'out');
+}
+function toggleBreathing() {
+  if (breathRunning) {
+    clearInterval(breathTimer);
+    breathTimer = null;
+    breathRunning = false;
+    breathCount = 4;
+    prevBreathCount = 4;
+    renderBreathUI(false);
+    return;
+  }
+  breathRunning = true;
+  breathIdx = 0;
+  breathCount = 4;
+  prevBreathCount = 4;
+  breathRounds = 0;
+  renderBreathUI(true);
+  breathTimer = setInterval(() => {
+    prevBreathCount = breathCount;
+    breathCount -= 1;
+    let resetFrame = false;
+    if (breathCount <= 0) {
+      breathIdx = (breathIdx + 1) % 3;
+      if (breathIdx === 0) breathRounds += 1;
+      breathCount = 4;
+      resetFrame = true;
+    }
+    renderBreathUI(resetFrame);
+  }, 1000);
+}
+document.getElementById('breathToggleBtn')?.addEventListener('click', toggleBreathing);
+document.getElementById('breathOrbBtn')?.addEventListener('click', toggleBreathing);
+
+// 2. Pilo Walk Goal Simulator with Smooth Rolling Step & XP Counters
+let activeGoalMin = 15;
+let lastRenderedSteps = 1500;
+let lastRenderedXp = 120;
+let stepRaf = null;
+const GOAL_DATA = {
+  10: { offset: 264, img: 'assets/character/greet.png', stepsNum: 1000, xpNum: 80, th: '10 นาที เริ่มต้นสบายๆ', en: '10 min, Gentle Start' },
+  15: { offset: 158, img: 'assets/character/happy.png', stepsNum: 1500, xpNum: 120, th: '15 นาที พอดีสำหรับทุกวัน', en: '15 min, Ideal Daily Goal' },
+  20: { offset: 48, img: 'assets/character/run.png', stepsNum: 2000, xpNum: 170, th: '20 นาที ฟิตสดชื่นเต็มที่', en: '20 min, Full Energy Boost' },
+};
+function renderGoalEstimator(animate = false) {
+  const d = GOAL_DATA[activeGoalMin] || GOAL_DATA[15];
+  const fg = document.getElementById('goalRingFg');
+  const img = document.getElementById('goalMascot');
+  const badge = document.getElementById('goalBadgeVal');
+  const st = document.getElementById('goalStepsOut');
+  const xp = document.getElementById('goalXpOut');
+  if (!fg || !img) return;
+  fg.style.strokeDashoffset = String(d.offset);
+  img.src = d.img;
+  badge.textContent = lang === 'en' ? d.en : d.th;
+
+  const unit = lang === 'en' ? ' steps' : ' ก้าว';
+  cancelAnimationFrame(stepRaf);
+  if (!animate || reducedMotion) {
+    lastRenderedSteps = d.stepsNum;
+    lastRenderedXp = d.xpNum;
+    st.textContent = `~${d.stepsNum.toLocaleString()}${unit}`;
+    xp.textContent = `+${d.xpNum} XP`;
+    return;
+  }
+  img.classList.remove('hop');
+  void img.offsetWidth;
+  img.classList.add('hop');
+  setTimeout(() => img.classList.remove('hop'), 280);
+
+  const fromSteps = lastRenderedSteps;
+  const toSteps = d.stepsNum;
+  const fromXp = lastRenderedXp;
+  const toXp = d.xpNum;
+  const t0 = performance.now();
+  const dur = 380;
+  function tick(now) {
+    const p = Math.min(1, (now - t0) / dur);
+    const eased = 1 - Math.pow(1 - p, 3);
+    const sVal = Math.round(fromSteps + (toSteps - fromSteps) * eased);
+    const xVal = Math.round(fromXp + (toXp - fromXp) * eased);
+    st.textContent = `~${sVal.toLocaleString()}${unit}`;
+    xp.textContent = `+${xVal} XP`;
+    if (p < 1) stepRaf = requestAnimationFrame(tick);
+    else { lastRenderedSteps = toSteps; lastRenderedXp = toXp; }
+  }
+  stepRaf = requestAnimationFrame(tick);
+}
+document.querySelectorAll('.goal-preset').forEach((btn) => {
+  btn.onclick = () => {
+    activeGoalMin = Number(btn.dataset.min || 15);
+    document.querySelectorAll('.goal-preset').forEach((b) => b.classList.toggle('active', b === btn));
+    renderGoalEstimator(true);
+  };
+});
+
+// 3. Interactive Pre-Walk Checklist + Live Progress Bar
+const prepChecked = [false, false, false];
+function renderPrepChecklist() {
+  const checkedCount = prepChecked.filter(Boolean).length;
+  const st = document.getElementById('prepStatus');
+  const img = document.getElementById('prepMascot');
+  const meter = document.getElementById('prepMeter');
+  const bar = document.getElementById('prepMeterBar');
+  const cta = document.getElementById('prepWalkCta');
+  if (!st || !img) return;
+  const ready = checkedCount === 3;
+  st.classList.toggle('ready', ready);
+  if (meter) meter.classList.toggle('ready', ready);
+  if (bar) bar.style.transform = `scaleX(${checkedCount / 3})`;
+  if (cta) cta.classList.toggle('is-ready', ready);
+  st.textContent = ready
+    ? (lang === 'en' ? 'Ready to Walk (3/3)' : 'พร้อมออกเดินแล้ว ครบ 3/3 ข้อ')
+    : (lang === 'en' ? `Progress: ${checkedCount} / 3` : `ติ๊กแล้ว ${checkedCount} / 3 ข้อ`);
+  img.src = ready ? 'assets/character/happy.png' : 'assets/character/greet.png';
+  img.classList.toggle('celebrate', ready);
+}
+document.querySelectorAll('.prep-item').forEach((btn) => {
+  btn.onclick = () => {
+    const idx = Number(btn.dataset.prep);
+    prepChecked[idx] = !prepChecked[idx];
+    btn.setAttribute('aria-checked', String(prepChecked[idx]));
+    renderPrepChecklist();
+    if (prepChecked[idx] && !reducedMotion) {
+      for (let i = 0; i < 8; i++) {
+        const dot = document.createElement('span');
+        dot.className = 'burst-dot';
+        const ang = (Math.PI * 2 * i) / 8;
+        const dist = 20 + Math.random() * 14;
+        dot.style.setProperty('--bx', `${Math.round(Math.cos(ang) * dist)}px`);
+        dot.style.setProperty('--by', `${Math.round(Math.sin(ang) * dist)}px`);
+        dot.style.background = i % 2 === 0 ? 'var(--color-accent)' : 'var(--color-gold)';
+        btn.appendChild(dot);
+        setTimeout(() => dot.remove(), 520);
+      }
+    }
+  };
+});
+
+/* ---------- Star Rating + Honest Prototype Feedback Form ---------- */
+let starVal = 0;
+const starBtns = [...document.querySelectorAll('.star-btn')];
+function paintStars(hoverVal = 0) {
+  const active = hoverVal || starVal;
+  starBtns.forEach((b, i) => b.classList.toggle('lit', i < active));
+  const note = document.getElementById('starNote');
+  note.textContent = active ? I18N[lang].star_labels[active - 1] : I18N[lang].star_prompt;
+}
+starBtns.forEach((btn) => {
+  const val = Number(btn.dataset.star);
+  btn.addEventListener('mouseenter', () => paintStars(val));
+  btn.addEventListener('mouseleave', () => paintStars(0));
+  btn.onclick = () => {
+    starVal = val;
+    btn.classList.remove('pop');
+    void btn.offsetWidth;
+    btn.classList.add('pop');
+    paintStars(0);
+    document.getElementById('fbInput').classList.remove('is-error');
+    const err = document.getElementById('fbErr');
+    err.classList.remove('show', 'is-note');
+  };
+});
+
+const fbInput = document.getElementById('fbInput');
+const fbErr = document.getElementById('fbErr');
+const sendFbBtn = document.getElementById('sendFbBtn');
+let fbResetTimer = null;
+fbInput.addEventListener('input', () => {
+  fbInput.classList.remove('is-error');
+  fbErr.classList.remove('show', 'is-note');
+  fbErrState = '';
+});
+
+document.getElementById('feedbackForm').onsubmit = (e) => {
+  e.preventDefault();
+  const form = e.currentTarget;
+  if (!fbInput.value.trim() && starVal === 0) {
+    fbInput.classList.add('is-error');
+    fbInput.classList.remove('shaking');
+    void fbInput.offsetWidth;
+    fbInput.classList.add('shaking');
+    fbErrState = 'err';
+    fbErr.textContent = I18N[lang].fb_err;
+    fbErr.classList.remove('is-note');
+    fbErr.classList.add('show');
+    fbInput.focus();
+    return;
+  }
+  if (!form.dataset.endpoint) {
+    const noteText = fbInput.value.trim();
+    const chosenStar = starVal;
+    clearTimeout(fbResetTimer);
+    sendFbBtn.disabled = true;
+    sendFbBtn.classList.remove('sent');
+    sendFbBtn.classList.add('sending');
+    const finishSave = () => {
+      try {
+        localStorage.setItem('kj_feedback_draft', JSON.stringify({ star: chosenStar, note: noteText, at: Date.now() }));
+      } catch { /* ignore */ }
+      sendFbBtn.classList.remove('sending');
+      sendFbBtn.classList.add('sent');
+      fbErrState = 'unwired';
+      fbErr.textContent = I18N[lang].fb_unwired;
+      fbErr.classList.add('show', 'is-note');
+      fbInput.value = '';
+      starVal = 0;
+      paintStars(0);
+      fbResetTimer = setTimeout(() => {
+        sendFbBtn.classList.remove('sent');
+        sendFbBtn.disabled = false;
+      }, 2000);
+    };
+    if (reducedMotion) finishSave();
+    else setTimeout(finishSave, 260);
+  }
+};
+
+function applyAll() {
+  const dict = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.setAttribute('data-theme', theme);
+  document.body.setAttribute('data-theme', theme);
+
+  if (reducedMotion) {
+    document.documentElement.setAttribute('data-motion', 'reduced');
+    document.body.setAttribute('data-motion', 'reduced');
+  } else {
+    document.documentElement.removeAttribute('data-motion');
+    document.body.removeAttribute('data-motion');
+  }
+
+  const sizeKey = ['', 'l', 'xl'][sizeIdx];
+  if (sizeKey) {
+    document.documentElement.setAttribute('data-size', sizeKey);
+    document.body.setAttribute('data-size', sizeKey);
+  } else {
+    document.documentElement.removeAttribute('data-size');
+    document.body.removeAttribute('data-size');
+  }
+
+  document.title = dict.doc_title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', dict.doc_desc);
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', dict.doc_title);
+  document.querySelector('meta[property="og:description"]')?.setAttribute('content', dict.doc_desc);
+
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const k = el.dataset.i18n;
+    if (dict[k]) el.textContent = dict[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+    const k = el.dataset.i18nHtml;
+    if (dict[k]) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+    const k = el.dataset.i18nAria;
+    if (dict[k]) el.setAttribute('aria-label', dict[k]);
+  });
+  document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+    const k = el.dataset.i18nTitle;
+    if (dict[k]) el.setAttribute('title', dict[k]);
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const k = el.dataset.i18nAlt;
+    if (dict[k]) el.setAttribute('alt', dict[k]);
+  });
+
+  if (fbErrState === 'err') fbErr.textContent = dict.fb_err;
+  else if (fbErrState === 'unwired') fbErr.textContent = dict.fb_unwired;
+
+  document.getElementById('themeBtn').setAttribute('aria-checked', String(theme === 'dark'));
+  document.getElementById('langBtn').textContent = lang === 'th' ? 'EN' : 'ไทย';
+  document.getElementById('sizeVal').textContent = dict.sizes[sizeIdx];
+  document.getElementById('sizeBtn').classList.toggle('on', sizeIdx > 0);
+  document.getElementById('motionVal').textContent = reducedMotion ? dict.motion_off : dict.motion_on;
+  document.getElementById('motionBtn').classList.toggle('on', reducedMotion);
+  document.getElementById('fbInput').placeholder = dict.fb_ph;
+  document.getElementById('speakBtn').innerHTML = speaking ? `${STOP_SVG} <span>${dict.stop_speak}</span>` : `${SPEAK_SVG} <span>${dict.speak}</span>`;
+  document.getElementById('speakBtn').classList.toggle('on', speaking);
+  const navBtn = document.getElementById('navMenuBtn');
+  if (navBtn) {
+    const isOpen = navBtn.getAttribute('aria-expanded') === 'true';
+    navBtn.setAttribute('aria-label', isOpen ? dict.menu_close_aria : dict.menu_open_aria);
+  }
+
+  renderNotifs();
+  paintStars(0);
+  renderBreathUI(false);
+  renderGoalEstimator(false);
+  renderPrepChecklist();
+  requestAnimationFrame(positionCatIndicator);
+}
+
+function syncFromPrefs(detail) {
+  if (!detail) return;
+  lang = detail.lang === 'en' ? 'en' : 'th';
+  theme = detail.theme === 'light' ? 'light' : 'dark';
+  sizeIdx = Math.max(0, SIZE_LIST.indexOf(detail.size));
+  reducedMotion = !detail.motion;
+  applyAll();
+}
+document.addEventListener('kj:prefs', (e) => syncFromPrefs(e.detail));
+
+document.getElementById('themeBtn').onclick = () => {
+  const next = theme === 'dark' ? 'light' : 'dark';
+  if (window.__kjPrefs && window.__kjPrefs.setTheme) window.__kjPrefs.setTheme(next);
+  else { theme = next; localStorage.setItem('kj_theme', theme); applyAll(); }
+};
+document.getElementById('langBtn').onclick = () => {
+  const next = lang === 'th' ? 'en' : 'th';
+  if (speaking) { window.speechSynthesis?.cancel(); speaking = false; }
+  if (window.__kjPrefs && window.__kjPrefs.setLang) window.__kjPrefs.setLang(next);
+  else { lang = next; localStorage.setItem('kj_lang', lang); applyAll(); }
+};
+document.getElementById('sizeBtn').onclick = () => {
+  const nextIdx = (sizeIdx + 1) % 3;
+  if (window.__kjPrefs && window.__kjPrefs.setSize) window.__kjPrefs.setSize(SIZE_LIST[nextIdx]);
+  else { sizeIdx = nextIdx; localStorage.setItem('kj_size', String(sizeIdx)); applyAll(); }
+};
+document.getElementById('motionBtn').onclick = () => {
+  const nextMotionOn = reducedMotion;
+  if (window.__kjPrefs && window.__kjPrefs.setMotion) window.__kjPrefs.setMotion(nextMotionOn);
+  else { reducedMotion = !reducedMotion; localStorage.setItem('kj_motion', reducedMotion ? 'reduced' : 'normal'); applyAll(); }
+};
+document.getElementById('speakBtn').onclick = () => {
+  if (!('speechSynthesis' in window)) { showToast(lang === 'en' ? 'Speech not supported' : 'เบราว์เซอร์นี้ไม่รองรับเสียงอ่าน'); return; }
+  const synth = window.speechSynthesis;
+  if (speaking) { synth.cancel(); speaking = false; applyAll(); return; }
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(I18N[lang].speech);
+  u.lang = lang === 'th' ? 'th-TH' : 'en-US';
+  u.rate = 0.94;
+  const voices = typeof synth.getVoices === 'function' ? synth.getVoices() : [];
+  const prefix = lang === 'th' ? 'th' : 'en';
+  const matched = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(prefix));
+  if (matched) u.voice = matched;
+  else if (voices.length === 0) {
+    showToast(lang === 'en' ? 'No browser TTS voices found; trying system voice' : 'ไม่พบรายชื่อเสียงอ่านในเครื่อง กำลังลองเสียงระบบ');
+  } else if (lang === 'th') {
+    showToast('ไม่พบเสียงอ่านภาษาไทยในเครื่อง กำลังใช้เสียงระบบแทน');
+  }
+  u.onend = () => { speaking = false; applyAll(); };
+  u.onerror = () => {
+    speaking = false;
+    applyAll();
+    showToast(lang === 'en' ? 'Read aloud is unavailable on this browser' : 'อุปกรณ์นี้ยังไม่รองรับการเล่นเสียงอ่านอัตโนมัติ');
+  };
+  speaking = true;
+  applyAll();
+  synth.speak(u);
+};
+
+document.getElementById('quickDemoBtn').onclick = () => {
+  const target = document.getElementById('story');
+  if (target) target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+};
+document.querySelectorAll('[data-modal]').forEach((el) => {
+  el.onclick = () => {
+    if (el.classList.contains('prod-card')) {
+      document.querySelectorAll('.prod-card').forEach((c) => c.classList.remove('active'));
+      el.classList.add('active');
+    }
+    openModal(el.dataset.modal, el);
+  };
+});
+document.querySelectorAll('.cat-tab').forEach((btn) => {
+  btn.onclick = () => {
+    document.querySelectorAll('.cat-tab').forEach((b) => {
+      const on = b === btn;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+    positionCatIndicator();
+    const cat = btn.dataset.cat;
+    let visIdx = 0;
+    document.querySelectorAll('.prod-card').forEach((c) => {
+      const hide = !(cat === 'all' || c.dataset.c === cat);
+      c.classList.toggle('is-hidden', hide);
+      c.classList.remove('is-entering');
+      if (!hide && !reducedMotion) {
+        c.style.setProperty('--fi', String(visIdx++));
+        void c.offsetWidth;
+        c.classList.add('is-entering');
+      }
+    });
+  };
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && notifPop.classList.contains('open')) {
+    notifPop.classList.remove('open');
+    bellBtn.setAttribute('aria-expanded', 'false');
+    const navBtn = document.getElementById('navMenuBtn');
+    const bellVisible = bellBtn.getClientRects().length > 0 && getComputedStyle(bellBtn).visibility !== 'hidden';
+    const targetFocus = bellVisible ? bellBtn : (notifTrigger || navBtn);
+    if (targetFocus && targetFocus.focus) targetFocus.focus();
+  }
+});
+
+const navMenuBtn = document.getElementById('navMenuBtn');
+const mainNavEl = document.getElementById('mainNav');
+function setNavMenu(open) {
+  if (!navMenuBtn || !mainNavEl) return;
+  mainNavEl.classList.toggle('open', open);
+  navMenuBtn.setAttribute('aria-expanded', String(open));
+  const dict = I18N[lang];
+  navMenuBtn.setAttribute('aria-label', open ? dict.menu_close_aria : dict.menu_open_aria);
+}
+if (navMenuBtn && mainNavEl) {
+  navMenuBtn.onclick = (e) => {
+    e.stopPropagation();
+    const next = !mainNavEl.classList.contains('open');
+    if (next && notifPop.classList.contains('open')) {
+      notifPop.classList.remove('open');
+      bellBtn.setAttribute('aria-expanded', 'false');
+    }
+    setNavMenu(next);
+  };
+  mainNavEl.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setNavMenu(false)));
+  document.addEventListener('click', (e) => {
+    if (mainNavEl.classList.contains('open') && !e.target.closest('#mainNav') && !e.target.closest('#navMenuBtn')) setNavMenu(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mainNavEl.classList.contains('open')) {
+      setNavMenu(false);
+      navMenuBtn.focus();
+    }
+  });
+}
+
+const fabStack = document.querySelector('.fab-stack');
+const backTop = document.getElementById('backTop');
+const header = document.getElementById('siteHeader');
+const scrollBar = document.getElementById('scrollBar');
+const navIds = ['heroSec', 'story', 'features', 'steps'];
+const navEls = [...document.querySelectorAll('.main-nav a[data-nav]')];
+function syncScrollNav() {
+  const y = window.scrollY;
+  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  scrollBar.style.transform = `scaleX(${Math.min(1, y / max)})`;
+  header.classList.toggle('scrolled', y > 12);
+  if (fabStack) fabStack.classList.toggle('on', y > 360);
+  backTop.classList.toggle('on', y > 360);
+  const probe = y + 160;
+  let cur = navIds[0];
+  for (const id of navIds) {
+    const el = document.getElementById(id);
+    if (el && probe >= el.offsetTop) cur = id;
+  }
+  navEls.forEach((a) => {
+    const on = a.dataset.nav === cur;
+    a.classList.toggle('is-active', on);
+    if (on) a.setAttribute('aria-current', 'location');
+    else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', syncScrollNav, { passive: true });
+syncScrollNav();
+backTop.onclick = () => window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+window.addEventListener('resize', positionCatIndicator);
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(() => requestAnimationFrame(positionCatIndicator));
+}
+
+applyAll();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

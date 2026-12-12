@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F1812">
+<meta name="color-scheme" content="dark light">
+<meta name="robots" content="noindex">
+<meta name="description" content="ไม่พบหน้านี้ในก้าวรวมใจ สามารถกลับหน้าแรก เปิดแอปนับก้าว หรือดูหน้าเครดิตได้ทันที">
+<script>
+(function () {
+  var b = '';
+  if (/^https?:$/i.test(location.protocol)) {
+    var p = location.pathname || '/';
+    b = (p === '/kaoruamjai-02-beta' || p.indexOf('/kaoruamjai-02-beta/') === 0) ? '/kaoruamjai-02-beta/' : '/';
+    document.write('<base href="' + b + '">');
+  }
+  window.__kjBase = b;
+  document.write(
+    '<link rel="icon" href="' + b + 'favicon.ico" sizes="32x32">' +
+    '<link rel="icon" href="' + b + 'assets/logo.svg" type="image/svg+xml">' +
+    '<link rel="apple-touch-icon" href="' + b + 'img/icons/apple-touch-icon.png">' +
+    '<link rel="stylesheet" href="' + b + 'css/tokens.css?v=62">' +
+    '<link rel="stylesheet" href="' + b + 'css/base.css?v=62">' +
+    '<link rel="stylesheet" href="' + b + 'css/site.css?v=62">' +
+    '<script src="' + b + 'js/boot.js"><\/script>'
+  );
+})();
+</script>
+<title>ก้าวรวมใจ: ไม่พบหน้านี้</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: oklch(16.8% 0.017 152);
+  --card: oklch(22.6% 0.024 152);
+  --card-2: oklch(20.2% 0.02 152);
+  --ink: oklch(96.5% 0.008 144);
+  --ink-body: oklch(89% 0.014 148);
+  --sub: oklch(79.5% 0.022 152);
+  --sub-readable: oklch(89% 0.014 148);
+  --line: oklch(33.5% 0.036 152);
+  --line-strong: oklch(44% 0.045 152);
+  --go: oklch(44% 0.12 152);
+  --god: oklch(83.5% 0.115 152);
+  --on-accent: oklch(98.5% 0.005 148);
+  --font-display: 'Prompt', sans-serif;
+  --font-body: 'IBM Plex Sans Thai', sans-serif;
+}
+:root[data-theme="light"] {
+  --bg: oklch(97.5% 0.008 140);
+  --card: oklch(99.2% 0.005 140);
+  --card-2: oklch(94.8% 0.012 140);
+  --ink: oklch(19% 0.022 152);
+  --ink-body: oklch(32% 0.024 152);
+  --sub: oklch(41% 0.022 152);
+  --sub-readable: oklch(32% 0.024 152);
+  --line: oklch(86.5% 0.016 144);
+  --line-strong: oklch(75% 0.025 148);
+  --go: oklch(40% 0.105 152);
+  --god: oklch(31% 0.092 152);
+  --on-accent: oklch(98.8% 0.005 148);
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+</style>
+<noscript>
+  <link rel="stylesheet" href="css/tokens.css?v=62">
+  <link rel="stylesheet" href="css/base.css?v=62">
+  <link rel="stylesheet" href="css/site.css?v=62">
+</noscript>
+</head>
+<body class="page">
+<a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <a class="brand" href="./"><img data-src="assets/logo.svg" alt="" width="36" height="36"><span data-i18n="brand">ก้าวรวมใจ</span></a>
+    <nav class="site-nav" aria-label="เมนูเว็บไซต์" data-i18n-aria="nav_aria">
+      <a class="nav-home-btn" href="./" data-i18n="nav_home_back">← กลับหน้าแรก</a>
+      <a href="app.html#/step" data-i18n="nav_app">แอป</a>
+      <a href="credits.html" data-i18n="nav_credits">เครดิต</a>
+    </nav>
+    <div class="head-tools" aria-label="การตั้งค่าการแสดงผล" data-i18n-aria="tools_aria">
+      <button type="button" class="dn-switch" id="themeBtn" role="switch" aria-checked="true" aria-label="สลับโหมดมืดและโหมดสว่าง">
+        <span class="dn-sky" aria-hidden="true">
+          <span class="dn-cloud"></span>
+          <svg class="dn-stars" aria-hidden="true" width="16" height="14" viewBox="0 0 16 14" fill="currentColor"><circle cx="3" cy="4" r="1.2"/><circle cx="11" cy="2.5" r="1"/><circle cx="8" cy="9.5" r="1.3"/><circle cx="14" cy="8" r=".9"/></svg>
+        </span>
+        <span class="dn-thumb" aria-hidden="true">
+          <svg class="ic-sun" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="ic-moon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+      <button type="button" class="ctrl-btn" id="langBtn" aria-label="สลับภาษา">EN</button>
+      <button type="button" class="ctrl-btn" id="sizeBtn" aria-label="ปรับขนาดตัวอักษร">ก <span id="sizeVal">ปกติ</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="nf">
+  <div class="wrap">
+    <div class="nf-panel">
+      <img data-src="assets/character/think.png" alt="ตัวละครก้าวรวมใจทำท่าสงสัย" width="180" height="180" class="nf-art" data-i18n-alt="art_alt">
+      <h1 data-i18n="h1">ไม่พบหน้านี้</h1>
+      <p data-i18n="desc">ลิงก์อาจพิมพ์ผิด หรือหน้านี้ถูกย้ายไปแล้ว ท่านสามารถกลับหน้าแรกหรือเข้าใช้งานแอปต่อได้ทันที</p>
+      <div class="nf-actions">
+        <a class="btn-cta" href="./" data-i18n="cta_home">กลับหน้าแรก</a>
+        <a class="nf-link" href="app.html#/step" data-i18n="cta_app">เปิดแอป</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-brand">
+      <strong data-i18n="brand">ก้าวรวมใจ</strong>
+      <span data-i18n="foot_desc">เพื่อสุขภาพผู้สูงอายุทุกวัน (ไม่ใช่เครื่องมือแพทย์)</span>
+    </div>
+    <nav class="foot-links" aria-label="ลิงก์ส่วนท้าย" data-i18n-aria="foot_aria">
+      <a href="./" data-i18n="foot_home">กลับหน้าแรก</a>
+      <a href="app.html#/step" data-i18n="nav_app">แอป</a>
+      <a href="credits.html" data-i18n="nav_credits">เครดิต</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var b = window.__kjBase || '';
+  var imgs = document.querySelectorAll('img[data-src]');
+  for (var i = 0; i < imgs.length; i++) {
+    imgs[i].src = b + imgs[i].getAttribute('data-src');
+  }
+  var m = document.createElement('script');
+  m.type = 'module';
+  m.src = b + 'js/site.js';
+  document.body.appendChild(m);
+})();
+</script>
+<script>
+(function () {
+  var T = {
+    th: {
+      title: 'ก้าวรวมใจ: ไม่พบหน้านี้',
+      skip: 'ข้ามไปเนื้อหา',
+      brand: 'ก้าวรวมใจ',
+      nav_aria: 'เมนูเว็บไซต์',
+      tools_aria: 'การตั้งค่าการแสดงผล',
+      foot_aria: 'ลิงก์ส่วนท้าย',
+      nav_home_back: '← กลับหน้าแรก',
+      nav_app: 'แอป',
+      nav_credits: 'เครดิต',
+      art_alt: 'ตัวละครก้าวรวมใจทำท่าสงสัย',
+      h1: 'ไม่พบหน้านี้',
+      desc: 'ลิงก์อาจพิมพ์ผิด หรือหน้านี้ถูกย้ายไปแล้ว ท่านสามารถกลับหน้าแรกหรือเข้าใช้งานแอปต่อได้ทันที',
+      cta_home: 'กลับหน้าแรก',
+      cta_app: 'เปิดแอป',
+      foot_desc: 'เพื่อสุขภาพผู้สูงอายุทุกวัน (ไม่ใช่เครื่องมือแพทย์)',
+      foot_home: 'กลับหน้าแรก',
+      size_lbl: { m: 'ปกติ', l: 'ใหญ่', xl: 'ใหญ่มาก' },
+      size_btn_prefix: 'ก ',
+      lang_btn: 'EN',
+      lang_aria: 'สลับเป็นภาษาอังกฤษ',
+      theme_aria_dark: 'โหมดมืดอยู่ แตะเพื่อสลับเป็นโหมดสว่าง',
+      theme_aria_light: 'โหมดสว่างอยู่ แตะเพื่อสลับเป็นโหมดมืด',
+      size_aria: 'ปรับขนาดตัวอักษร'
+    },
+    en: {
+      title: 'Kaoruamjai: Page Not Found',
+      skip: 'Skip to content',
+      brand: 'Kaoruamjai',
+      nav_aria: 'Site navigation',
+      tools_aria: 'Display preferences',
+      foot_aria: 'Footer links',
+      nav_home_back: '← Back to Home',
+      nav_app: 'App',
+      nav_credits: 'Credits',
+      art_alt: 'Kaoruamjai companion looking puzzled',
+      h1: 'Page Not Found',
+      desc: 'This link may have a typo or the page may have moved. You can head back home or open the app right away.',
+      cta_home: 'Back to Home',
+      cta_app: 'Open App',
+      foot_desc: 'Everyday senior wellness (not a medical device)',
+      foot_home: 'Back to Home',
+      size_lbl: { m: 'Normal', l: 'Large', xl: 'XL' },
+      size_btn_prefix: 'A ',
+      lang_btn: 'ไทย',
+      lang_aria: 'Switch to Thai',
+      theme_aria_dark: 'Dark mode active, tap to switch to light mode',
+      theme_aria_light: 'Light mode active, tap to switch to dark mode',
+      size_aria: 'Cycle text size'
+    }
+  };
+
+  var themeBtn = document.getElementById('themeBtn');
+  var langBtn = document.getElementById('langBtn');
+  var sizeBtn = document.getElementById('sizeBtn');
+  var sizeVal = document.getElementById('sizeVal');
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+
+  function syncUI(p) {
+    var lang = p && p.lang === 'en' ? 'en' : 'th';
+    var theme = p && p.theme === 'light' ? 'light' : 'dark';
+    var size = p && (p.size === 'l' || p.size === 'xl') ? p.size : 'm';
+    var dict = T[lang];
+
+    document.title = dict.title;
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'light' ? '#F5F7F3' : '#0F1812');
+
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-i18n');
+      if (dict[k]) nodes[i].textContent = dict[k];
+    }
+    var ariaNodes = document.querySelectorAll('[data-i18n-aria]');
+    for (var j = 0; j < ariaNodes.length; j++) {
+      var ak = ariaNodes[j].getAttribute('data-i18n-aria');
+      if (dict[ak]) ariaNodes[j].setAttribute('aria-label', dict[ak]);
+    }
+    var altNodes = document.querySelectorAll('[data-i18n-alt]');
+    for (var m = 0; m < altNodes.length; m++) {
+      var mk = altNodes[m].getAttribute('data-i18n-alt');
+      if (dict[mk]) altNodes[m].setAttribute('alt', dict[mk]);
+    }
+
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-checked', String(theme === 'dark'));
+      themeBtn.setAttribute('aria-label', theme === 'dark' ? dict.theme_aria_dark : dict.theme_aria_light);
+    }
+    if (langBtn) {
+      langBtn.textContent = dict.lang_btn;
+      langBtn.setAttribute('aria-label', dict.lang_aria);
+    }
+    if (sizeBtn && sizeVal) {
+      sizeBtn.firstChild.nodeValue = dict.size_btn_prefix;
+      sizeVal.textContent = dict.size_lbl[size] || dict.size_lbl.m;
+      sizeBtn.setAttribute('aria-label', dict.size_aria);
+      sizeBtn.classList.toggle('on', size !== 'm');
+    }
+  }
+
+  var api = window.__kjPrefs;
+  if (api) {
+    syncUI(api.get());
+    document.addEventListener('kj:prefs', function (e) { syncUI(e.detail || api.get()); });
+    if (themeBtn) {
+      themeBtn.addEventListener('click', function () {
+        var cur = api.get().theme;
+        api.setTheme(cur === 'dark' ? 'light' : 'dark');
+      });
+    }
+    if (langBtn) {
+      langBtn.addEventListener('click', function () {
+        var cur = api.get().lang;
+        api.setLang(cur === 'th' ? 'en' : 'th');
+      });
+    }
+    if (sizeBtn) {
+      sizeBtn.addEventListener('click', function () {
+        var cur = api.get().size;
+        var next = cur === 'm' ? 'l' : (cur === 'l' ? 'xl' : 'm');
+        api.setSize(next);
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
