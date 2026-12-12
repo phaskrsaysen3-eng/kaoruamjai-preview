@@ -4,7 +4,8 @@ import { confetti } from './ui.js';
 import { initPwa } from './pwa.js';
 
 const root = document.documentElement;
-const moving = () => root.dataset.motion !== 'off';
+const prefersReduced = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true;
+const moving = () => root.dataset.motion !== 'off' && root.dataset.motion !== 'reduced' && !prefersReduced();
 const $ = (s) => document.querySelector(s);
 
 /* ---------- เผยเนื้อหาอย่างนุ่มนวลเมื่อเลื่อนถึง ---------- */

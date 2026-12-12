@@ -543,7 +543,7 @@ function readinessForm(input) {
 function readinessBanner(r) {
   const s = S();
   const tone = { go: ['var(--leafs)', 'var(--god)', 'พร้อมออกกำลังกาย'], light: ['var(--suns)', 'var(--sunt)', 'วันนี้ทำเบาๆ'], rest: ['var(--skys)', 'var(--skyd)', 'วันนี้พักก่อน'], urgent: ['var(--roses)', 'var(--rosed)', 'ต้องได้รับการดูแลทันที'] }[r.status];
-  if (r.status === 'go' && r.actions.includes('carb_first')) { tone[0] = 'var(--suns)'; tone[1] = 'var(--sunt)'; tone[2] = 'กินของว่างก่อน แล้วค่อยเริ่ม'; }
+  if (r.status === 'go' && r.actions.includes('carb_first')) { tone[0] = 'var(--warns)'; tone[1] = 'var(--warn)'; tone[2] = 'กินของว่างก่อน แล้วค่อยเริ่ม'; }
   const prompt3 = shouldPromptFreeze(s.unwellDates, todayKey());
   return `<div class="card stack-v" style="background:${tone[0]};color:${tone[1]}"><b class="h">${tone[2]}</b>
     ${r.msgs.length ? `<ul class="list">${r.msgs.map((m) => `<li>${esc(m.text)}</li>`).join('')}</ul>` : '<p>ไม่พบสัญญาณที่ต้องระวังวันนี้</p>'}

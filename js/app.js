@@ -104,7 +104,7 @@ function syncHeaderControls() {
     const k = el.dataset.appI18n;
     if (dict[k]) el.textContent = dict[k];
   });
-  const p = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'dark', size: S.settings.size, lang: en ? 'en' : 'th' };
+  const p = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'light', size: S.settings.size, lang: en ? 'en' : 'th' };
   const themeBtn = document.getElementById('appThemeBtn');
   const themeLbl = document.getElementById('appThemeLbl');
   const langBtn = document.getElementById('appLangBtn');
@@ -664,7 +664,7 @@ V.step = () => {
       <div class="vitals-grid">
         <div class="vital-box vb-steps"><span class="vb-ic">${ic('feet', 22, 'var(--go)')}</span><div class="vb-txt"><span class="vb-lbl">${todaySteps ? (en ? 'Steps today' : 'ก้าววันนี้') : (en ? 'Steps this week' : 'ก้าวสัปดาห์นี้')}</span><b class="vb-val tnum">${nf(todaySteps || weekSteps)} <small>${en ? 'steps' : 'ก้าว'}</small></b></div></div>
         <button class="vital-box vb-sleep" data-act="qSleep" type="button"><span class="vb-ic">${ic('clock', 22, 'var(--skyd)')}</span><div class="vb-txt"><span class="vb-lbl">${en ? 'Sleep' : 'การนอน'}</span><b class="vb-val tnum">${S.quickLog?.sleep != null ? `${S.quickLog.sleep} <small>${en ? 'hr' : 'ชม.'}</small>` : (en ? 'Tap to log' : 'แตะบันทึก')}</b></div></button>
-        <button class="vital-box vb-hr" data-act="qBp" type="button"><span class="vb-ic">${ic('heart', 22, 'var(--rosed)')}</span><div class="vb-txt"><span class="vb-lbl">${en ? 'Pulse' : 'ชีพจร'}</span><b class="vb-val tnum">${S.quickLog?.hr != null ? `${S.quickLog.hr} <small>${en ? 'bpm' : 'ครั้ง/นาที'}</small>` : (en ? 'Tap to log' : 'แตะบันทึก')}</b></div></button>
+        <button class="vital-box vb-hr" data-act="qBp" type="button"><span class="vb-ic">${ic('heart', 22, 'var(--ink)')}</span><div class="vb-txt"><span class="vb-lbl">${en ? 'Pulse' : 'ชีพจร'}</span><b class="vb-val tnum">${S.quickLog?.hr != null ? `${S.quickLog.hr} <small>${en ? 'bpm' : 'ครั้ง/นาที'}</small>` : (en ? 'Tap to log' : 'แตะบันทึก')}</b></div></button>
       </div>
     </div>
 
@@ -686,7 +686,7 @@ V.step = () => {
           <span class="ql-txt"><b>${en ? 'Weight' : 'น้ำหนัก'}</b><small>${S.quickLog?.weight != null ? `${S.quickLog.weight.toFixed(1)} ${en ? 'kg' : 'กก.'}` : (en ? 'Tap to log' : 'แตะบันทึก')}</small></span>
         </button>
         <button class="ql-btn ql-bp" data-act="qBp" type="button">
-          <span class="ql-ic">${ic('pulse', 24, 'var(--rosed)')}</span>
+          <span class="ql-ic">${ic('pulse', 24, 'var(--ink)')}</span>
           <span class="ql-txt"><b>${en ? 'BP · Pulse' : 'ความดัน · ชีพจร'}</b><small>${S.quickLog?.bp ? `${esc(S.quickLog.bp)} · ${S.quickLog.hr || '—'}` : (en ? 'Tap to log' : 'แตะบันทึก')}</small></span>
         </button>
         <button class="ql-btn ql-meal" data-act="qMeal" type="button">
@@ -976,7 +976,7 @@ V.team = () => {
     </div>
     <div class="grid2">
       <button class="card col" data-go="invite" style="text-align:left;gap:6px">${ic('team', 28, 'var(--skyd)')}<b class="h" style="font-weight:700">${en ? 'Invite Neighbor' : 'ชวนเพื่อนบ้าน'}</b><span class="sub" style="font-size:.95rem">${en ? 'Scan QR when meeting' : 'สแกนคิวอาร์ตอนเจอกัน'}</span></button>
-      <button class="card col" data-go="family" style="text-align:left;gap:6px">${ic('heart', 28, 'var(--rosed)')}<b class="h" style="font-weight:700">${en ? 'Family View' : 'มุมลูกหลาน'}</b><span class="sub" style="font-size:.95rem">${S.requests.length ? (en ? `${S.requests.length} join requests` : `คำขอเข้าก๊วน ${S.requests.length} รายการ`) : (en ? 'View progress' : 'ดูความคืบหน้า')}</span></button>
+      <button class="card col" data-go="family" style="text-align:left;gap:6px">${ic('heart', 28, 'var(--ink)')}<b class="h" style="font-weight:700">${en ? 'Family View' : 'มุมลูกหลาน'}</b><span class="sub" style="font-size:.95rem">${S.requests.length ? (en ? `${S.requests.length} join requests` : `คำขอเข้าก๊วน ${S.requests.length} รายการ`) : (en ? 'View progress' : 'ดูความคืบหน้า')}</span></button>
     </div>
     <div class="sample">${en ? 'Club data is sample demo data (no accounts yet)' : 'ข้อมูลก๊วนเป็นตัวอย่าง (ต้นแบบยังไม่มีบัญชีผู้ใช้)'}</div>
   </section>`;
@@ -1068,14 +1068,14 @@ V.family = () => {
     ${S.requests.length ? `<div class="card" style="border:1.5px solid var(--color-warm-border);background:var(--suns)"><div class="row" style="gap:8px;font-weight:700;color:var(--sunt)">${ic('shield', 20, 'var(--sunt)')} ${en ? 'New Join Requests' : 'คำขอเข้าก๊วนใหม่'}</div>
       ${S.requests.map((r, i) => `<div class="row" style="margin-top:10px">${avatar(r.name, 44, r.name)}<div style="flex:1;line-height:1.4"><b>${esc(r.name)}</b><br><span class="sub">${en ? `Invited by ${esc(r.by)}` : `${esc(r.by)}ชวนเมื่อเช้า`}</span></div></div>
       <div class="grid2" style="margin-top:12px"><button class="btn go sm" data-approve="${i}">${ic('check', 20, 'var(--on-accent)', 3)} ${en ? 'Approve' : 'อนุมัติ'}</button><button class="btn ghost sm" data-deny="${i}">${en ? 'Unknown' : 'ไม่รู้จัก'}</button></div>`).join('')}</div>` : `<div class="card sub">${en ? 'No pending requests' : 'ไม่มีคำขอเข้าก๊วนใหม่'}</div>`}
-    <div class="note row" style="background:var(--card);box-shadow:var(--ring)">${ic('heart', 24, 'var(--rosed)')}<span>${en ? 'Family sees walk days, minutes & mood only — never GPS location, medical details, or mental screening answers.' : 'ลูกหลานเห็นแค่วันที่เดิน นาที และความรู้สึก ไม่เห็นตำแหน่ง ไม่เห็นรายละเอียดอาการป่วย และไม่เห็นคำตอบแบบประเมินใจ'}</span></div>
+    <div class="note row" style="background:var(--card);box-shadow:var(--ring)">${ic('heart', 24, 'var(--ink)')}<span>${en ? 'Family sees walk days, minutes & mood only — never GPS location, medical details, or mental screening answers.' : 'ลูกหลานเห็นแค่วันที่เดิน นาที และความรู้สึก ไม่เห็นตำแหน่ง ไม่เห็นรายละเอียดอาการป่วย และไม่เห็นคำตอบแบบประเมินใจ'}</span></div>
     <div class="sample">${en ? 'Sample data · Not a medical device · Call 1669 in emergencies' : 'ข้อมูลตัวอย่าง · ไม่ใช่เครื่องมือแพทย์ ถ้าไม่สบายโทร 1669'}</div>
   </section>`;
 };
 
 V.settings = () => {
   const en = isEn();
-  const prefs = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'dark', lang: en ? 'en' : 'th' };
+  const prefs = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'light', lang: en ? 'en' : 'th' };
   speech = en
     ? 'Settings page: customize theme, language, text size, voice, motion, and device data'
     : 'หน้าตั้งค่า ปรับขนาดตัวหนังสือ เสียงอ่าน ภาพเคลื่อนไหว และข้อมูลของฉัน';
@@ -1086,7 +1086,7 @@ V.settings = () => {
     ${sampleBar()}
     <div class="top">${back('step')}<div style="flex:1;min-width:0"><h1 class="h title">${en ? 'Settings' : 'ตั้งค่า'}</h1></div></div>
     <div class="card col">
-      <b class="h" style="font-size:1.15rem">${en ? 'Theme' : 'โหมดสีหน้าจอ'}</b>${prefSeg('theme', prefs.theme, [['dark', en ? 'Dark (Low Glare)' : 'โหมดมืด (สบายตา)'], ['light', en ? 'Light (High Contrast)' : 'โหมดสว่าง']])}
+      <b class="h" style="font-size:1.15rem">${en ? 'Theme' : 'โหมดสีหน้าจอ'}</b>${prefSeg('theme', prefs.theme, [['light', en ? 'Light (Pure)' : 'โหมดสว่าง'], ['dark', en ? 'Dark (Obsidian)' : 'โหมดมืด (สบายตา)']])}
       <b class="h" style="font-size:1.15rem;margin-top:6px">${en ? 'Language' : 'ภาษา'}</b>${prefSeg('lang', prefs.lang, [['th', 'ภาษาไทย'], ['en', 'English']])}
     </div>
     <div class="card col"><b class="h" style="font-size:1.15rem">${en ? 'Text Size' : 'ขนาดตัวอักษร'}</b>${seg('size', [['m', en ? 'Normal' : 'ปกติ'], ['l', en ? 'Large' : 'ใหญ่'], ['xl', en ? 'Extra Large' : 'ใหญ่มาก']])}</div>

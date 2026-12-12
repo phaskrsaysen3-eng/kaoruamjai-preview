@@ -127,7 +127,7 @@ export function toast(text) {
 export function confetti(host, n = 36) {
   const m = document.documentElement.dataset.motion;
   if (m === 'off' || m === 'reduced' || !host) return;
-  const cs = ['var(--sun)', 'var(--sky)', 'var(--berry)', 'var(--leaf)', 'var(--go)', 'var(--color-gold, var(--sun))'];
+  const cs = ['var(--ink)', 'var(--sub)', 'var(--line-strong)', 'var(--go)', 'var(--ink-body)'];
   for (let i = 0; i < n; i++) {
     const c = document.createElement('i'); c.className = 'conf'; c.style.background = cs[i % cs.length];
     const a = Math.random() * Math.PI * 2, r = 90 + Math.random() * 160;
