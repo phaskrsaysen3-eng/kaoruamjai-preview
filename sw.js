@@ -1,6 +1,6 @@
 // ก้าวรวมใจ — service worker: ใช้เครือข่ายก่อนเสมอ (ได้ไฟล์ใหม่ล่าสุด) ถ้าเน็ตหลุดค่อยใช้สำเนาในเครื่อง
 // ไม่แคช /api/ เพราะข้อมูลการเดินและคำของานอดิเรกต้องเรียกเซิร์ฟเวอร์จริงเท่านั้น
-const CACHE = 'kaoruamjai-v65';
+const CACHE = 'kaoruamjai-v66';
 const SHELL = [
   './', 'app.html', 'credits.html', '404.html', 'manifest.webmanifest', 'favicon.ico',
   'css/app.css', 'css/site.css', 'css/tokens.css', 'css/base.css', 'css/home.css',
@@ -8,7 +8,7 @@ const SHELL = [
   'js/character3d.js', 'js/exercise-3d.js', 'js/exercise-illustrations.js', 'js/exercise-guide-ui.js', 'js/vendor/three.module.min.js',
   'js/core/gait.js', 'js/core/score.js', 'js/core/sign.js', 'js/core/progress.js', 'js/core/assess.js', 'js/core/stats.js',
   'js/core/exercises.js', 'js/core/exercise-guides.js', 'js/core/safety.js', 'js/core/plan-progress.js', 'js/core/mood.js', 'js/core/hobby.js',
-  'assets/logo.svg', 'img/icons/icon-192.png', 'img/icons/icon-512.png', 'img/hero-card-couple.jpg', 'img/hero-card-club.jpg', 'img/hero-card-solo.jpg', 'img/app-step.png', 'img/app-me.webp', 'img/app-team.webp',
+  'assets/logo.svg', 'img/icons/icon-192.png', 'img/icons/icon-512.png', 'img/hero-card-couple.jpg', 'img/hero-card-club.jpg', 'img/hero-card-solo.jpg', 'img/hero-card-stretch.jpg', 'img/app-step.png', 'img/app-me.webp', 'img/app-team.webp',
   'assets/avatars/daeng.png', 'assets/avatars/chai.png', 'assets/avatars/boon.png', 'assets/avatars/ngam.png', 'assets/avatars/mee.png',
   'assets/character/peek.png', 'assets/character/peek-hand.png', 'assets/character/greet.png', 'assets/character/main.png', 'assets/character/happy.png', 'assets/character/run.png', 'assets/character/sleep.png',
   'assets/character/cute.png', 'assets/character/think.png', 'assets/character/sad.png', 'assets/character/angry.png', 'assets/character/read.png', 'assets/character/work.png',

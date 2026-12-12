@@ -1,7 +1,7 @@
 /* Hallmark · shape: document · genre: editorial · theme: brand · modes: light+dark · surface: absolute · redesign: restyle
- * paper: #FFFFFF · accent: #000000 · display: Prompt · body: IBM Plex Sans Thai · hero: Document · nav: sticky-bar · footer: unified · signature: Apple-inspired monochrome light and obsidian dark document and error pages with frosted header, living aura backdrop, and synced theme, language, and text-size controls
- * axes: light/grotesk-sans/monochrome · posture: monochrome · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, Apple-inspired monochrome document and 404 system sharing tokens.css light-default and obsidian dark surfaces with frosted header and subtle GPU living aura */
+ * paper: #FFFFFF · accent: #15803D · display: Prompt · body: IBM Plex Sans Thai · hero: Document · nav: sticky-bar · footer: unified · signature: Monochrome Premium and Soft Green Aura document and error pages with frosted header, living botanical mist aura, and synced theme, language, and text-size controls
+ * axes: light/grotesk-sans/chromatic-green · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, Monochrome Premium and Soft Green Aura document and 404 system sharing tokens.css emerald accents and obsidian dark surfaces with frosted header and subtle GPU living aura */
 
 @keyframes siteAuraDrift {
   0%, 100% {
@@ -154,9 +154,9 @@ a {
 }
 
 .site-nav a[aria-current="page"] {
-  color: var(--ink);
-  background: var(--card-2);
-  border-color: var(--line-strong);
+  color: var(--color-accent-text);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
 }
 
 .site-nav a.nav-home-btn {
@@ -166,9 +166,9 @@ a {
 }
 
 .site-nav a.nav-home-btn:hover {
-  background: var(--card-2);
-  border-color: var(--ink);
-  color: var(--ink);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent-text);
 }
 
 .head-tools {
@@ -198,16 +198,16 @@ a {
 }
 
 .ctrl-btn:hover {
-  background: var(--card-2);
-  border-color: var(--ink);
-  color: var(--ink);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent-text);
 }
 
 .ctrl-btn.on {
-  background: var(--card-2);
-  border-color: var(--ink);
-  color: var(--ink);
-  box-shadow: inset 0 0 0 1px var(--ink);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent-text);
+  box-shadow: inset 0 0 0 1px var(--color-accent);
 }
 
 .ctrl-btn:active {
@@ -234,7 +234,7 @@ a {
 }
 
 .dn-switch:hover {
-  border-color: var(--ink);
+  border-color: var(--color-accent);
 }
 
 .dn-thumb {
@@ -303,9 +303,9 @@ a {
 }
 
 .btn-back-home:hover {
-  background: var(--card-2);
-  border-color: var(--ink);
-  color: var(--ink);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent-text);
 }
 
 .btn-cta {
@@ -357,9 +357,9 @@ a {
 
 .btn-sec:hover,
 .nf-link:hover {
-  background: var(--card-2);
-  border-color: var(--ink);
-  color: var(--ink);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent-text);
 }
 
 .btn-sec:active,
@@ -556,12 +556,12 @@ a {
   white-space: nowrap;
   font-weight: 700;
   font-size: var(--text-lg);
-  color: var(--ink);
+  color: var(--god);
   font-variant-numeric: tabular-nums;
 }
 
 .tbl tr:target td {
-  background: var(--card-2);
+  background: var(--color-accent-soft);
   color: var(--ink);
 }
 
@@ -569,7 +569,7 @@ a {
 .note-box a,
 .ref-list a {
   font-weight: 700;
-  color: var(--ink);
+  color: var(--god);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
@@ -641,8 +641,8 @@ a {
   font-size: var(--text-md);
   line-height: 1.7;
   color: var(--ink);
-  background: var(--card-2);
-  border: 1px solid var(--line-strong);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
   border-radius: var(--radius-sm);
   padding: var(--space-md) var(--space-lg);
   margin-top: var(--space-md);
@@ -759,7 +759,7 @@ a {
 
 .foot a {
   font-weight: 700;
-  color: var(--ink);
+  color: var(--god);
   text-decoration: underline;
   text-underline-offset: 4px;
   min-height: 44px;
@@ -769,7 +769,7 @@ a {
 }
 
 .foot a:hover {
-  color: var(--sub);
+  color: var(--ink);
 }
 
 /* ---------- Responsive Breakpoints (360/375/430/768/1024/1440/1920px safe at xl) ---------- */

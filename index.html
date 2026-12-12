@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/tokens.css?v=65">
-<link rel="stylesheet" href="css/base.css?v=65">
-<link rel="stylesheet" href="css/home.css?v=65">
-<script src="js/boot.js?v=65"></script>
+<link rel="stylesheet" href="css/tokens.css?v=66">
+<link rel="stylesheet" href="css/base.css?v=66">
+<link rel="stylesheet" href="css/home.css?v=66">
+<script src="js/boot.js?v=66"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip_main">ข้ามไปเนื้อหา</a>
@@ -126,7 +126,7 @@
 </header>
 
 <main id="main">
-  <!-- Section 1: Canva Split Editorial Hero (Peeking Chibi Mascot + Tilted 5-Card Kaoruamjai Collage) -->
+  <!-- Section 1: Two-Column Monochrome x Green Aura Hero + 4-Image Alternating Gallery -->
   <section class="hero" id="heroSec">
     <div class="wrap hero-shell">
       <div class="hero-body">
@@ -135,6 +135,7 @@
           <h1 data-i18n="hero_h1">ก้าวรวมใจ</h1>
           <img class="hero-peek-hand" src="assets/character/peek-hand.png" width="633" height="613" alt="" aria-hidden="true">
         </div>
+        <p class="hero-brand-line" lang="en">KAORUAMJAI</p>
         <p class="hero-kicker" data-i18n="hero_kicker">เพื่อสุขภาพผู้สูงอายุทุกวัน</p>
         <p class="hero-sub" data-i18n="hero_sub">แอปนับก้าวและดูแลสุขภาพสำหรับผู้สูงอายุ อ่านง่าย ปุ่มใหญ่ แค่พกมือถือก็เดินได้ทันที</p>
         <div class="hero-ctas">
@@ -143,16 +144,27 @@
         </div>
       </div>
 
-      <div class="hero-collage" aria-label="ภาพตัวอย่างแอปและกิจกรรมก้าวรวมใจ" data-i18n-aria="collage_aria">
+      <div class="hero-collage hero-gallery" id="heroGallery" aria-label="ภาพกิจกรรมเดินออกกำลังกายของผู้สูงอายุ ก้าวรวมใจ" data-i18n-aria="collage_aria">
         <div class="collage-grid">
-          <div class="collage-col col-a">
-            <figure class="collage-tile pos-bottom"><img src="img/hero-card-couple.jpg" width="540" height="720" fetchpriority="high" alt="ผู้สูงอายุเดินออกกำลังกายคู่กันยามเช้า" data-i18n-alt="alt_couple"></figure>
-            <figure class="collage-tile is-screen"><img src="img/app-step.webp" width="390" height="844" fetchpriority="high" alt="หน้าแอปภารกิจเดิน 15 นาที" data-i18n-alt="alt_app_step"><figcaption class="mockup-en-cap" data-i18n="cap_step">15-Min Daily Walk</figcaption></figure>
-            <figure class="collage-tile pos-top"><img src="img/hero-card-solo.jpg" width="540" height="720" alt="คุณป้ายิ้มสดใสเดินออกกำลังกายในสวน" data-i18n-alt="alt_solo"></figure>
+          <div class="gallery-col-wrap col-wrap-a" id="heroColA">
+            <div class="collage-col col-a">
+              <figure class="collage-tile tile-tilt-neg pos-bottom">
+                <img src="img/hero-card-couple.jpg" width="540" height="720" fetchpriority="high" alt="ผู้สูงอายุเดินออกกำลังกายคู่กันยามเช้า" data-i18n-alt="alt_couple">
+              </figure>
+              <figure class="collage-tile tile-tilt-neg pos-top">
+                <img src="img/hero-card-solo.jpg" width="540" height="720" alt="คุณป้ายิ้มสดใสเดินออกกำลังกายในสวน" data-i18n-alt="alt_solo">
+              </figure>
+            </div>
           </div>
-          <div class="collage-col col-b">
-            <figure class="collage-tile is-screen"><img src="img/app-me.webp" width="390" height="844" alt="หน้าตัวละคร 3D โตได้" data-i18n-alt="alt_app_me"><figcaption class="mockup-en-cap" data-i18n="cap_me">Level 7 Growing Buddy</figcaption></figure>
-            <figure class="collage-tile pos-top"><img src="img/hero-card-club.jpg" width="540" height="720" alt="ก๊วนเพื่อนบ้านเดินด้วยกันในสวนสาธารณะ" data-i18n-alt="alt_club"></figure>
+          <div class="gallery-col-wrap col-wrap-b" id="heroColB">
+            <div class="collage-col col-b">
+              <figure class="collage-tile tile-tilt-pos pos-top">
+                <img src="img/hero-card-club.jpg" width="540" height="720" fetchpriority="high" alt="ก๊วนเพื่อนบ้านเดินด้วยกันในสวนสาธารณะ" data-i18n-alt="alt_club">
+              </figure>
+              <figure class="collage-tile tile-tilt-pos">
+                <img src="img/hero-card-stretch.jpg" width="540" height="720" alt="ผู้สูงอายุยืดเหยียดร่างกายอบอุ่นก่อนเดินในสวน" data-i18n-alt="alt_stretch">
+              </figure>
+            </div>
           </div>
         </div>
       </div>
@@ -615,6 +627,7 @@ const I18N = {
     alt_solo: 'คุณป้ายิ้มสดใสเดินออกกำลังกายในสวน',
     alt_app_me: 'หน้าตัวละคร 3D โตได้',
     alt_club: 'ก๊วนเพื่อนบ้านเดินด้วยกันในสวนสาธารณะ',
+    alt_stretch: 'ผู้สูงอายุยืดเหยียดร่างกายอบอุ่นก่อนเดินในสวน',
     alt_greet: 'ตัวละครก้าวรวมใจทักทาย',
     alt_happy: 'ตัวละครก้าวรวมใจดีใจ',
     alt_main: 'ตัวละครก้าวรวมใจ',
@@ -701,6 +714,7 @@ const I18N = {
     alt_solo: 'Smiling older adult walking in the park',
     alt_app_me: '3D growing buddy screen',
     alt_club: 'Neighborhood walking club in the park',
+    alt_stretch: 'Older adult gently stretching before a morning walk',
     alt_greet: 'Kaoruamjai buddy greeting',
     alt_happy: 'Kaoruamjai buddy cheering',
     alt_main: 'Kaoruamjai companion',
@@ -1310,7 +1324,7 @@ document.querySelectorAll('.prep-item').forEach((btn) => {
         const dist = 20 + Math.random() * 14;
         dot.style.setProperty('--bx', `${Math.round(Math.cos(ang) * dist)}px`);
         dot.style.setProperty('--by', `${Math.round(Math.sin(ang) * dist)}px`);
-        dot.style.background = i % 2 === 0 ? 'var(--color-ink)' : 'var(--color-decorative)';
+        dot.style.background = i % 2 === 0 ? 'var(--color-accent)' : 'var(--color-accent-bright)';
         btn.appendChild(dot);
         setTimeout(() => dot.remove(), 520);
       }
@@ -1469,6 +1483,7 @@ function applyAll() {
   renderBreathUI(false);
   renderGoalEstimator(false);
   renderPrepChecklist();
+  if (typeof updateHeroGalleryParallax === 'function') updateHeroGalleryParallax();
   requestAnimationFrame(positionCatIndicator);
 }
 
@@ -1608,6 +1623,35 @@ if (navMenuBtn && mainNavEl) {
   });
 }
 
+/* ---------- Alternating Opposing Scroll Parallax for 4-Image Hero Gallery ---------- */
+const heroSecEl = document.getElementById('heroSec');
+const heroColAEl = document.getElementById('heroColA');
+const heroColBEl = document.getElementById('heroColB');
+let heroScrollRaf = 0;
+
+function updateHeroGalleryParallax() {
+  heroScrollRaf = 0;
+  if (!heroSecEl || !heroColAEl || !heroColBEl) return;
+  if (reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroColAEl.style.setProperty('--scroll-y', '0px');
+    heroColBEl.style.setProperty('--scroll-y', '0px');
+    return;
+  }
+  const rect = heroSecEl.getBoundingClientRect();
+  const vh = Math.max(1, window.innerHeight);
+  const total = Math.max(1, rect.height + vh);
+  const progress = Math.max(0, Math.min(1, (vh - rect.top) / total));
+  const centered = (progress - 0.5) * 2;
+  const maxShift = window.innerWidth < 768 ? 10 : 22;
+  const shiftA = (-centered * maxShift).toFixed(2);
+  const shiftB = (centered * maxShift).toFixed(2);
+  heroColAEl.style.setProperty('--scroll-y', `${shiftA}px`);
+  heroColBEl.style.setProperty('--scroll-y', `${shiftB}px`);
+}
+function scheduleHeroGalleryParallax() {
+  if (!heroScrollRaf) heroScrollRaf = requestAnimationFrame(updateHeroGalleryParallax);
+}
+
 const fabStack = document.querySelector('.fab-stack');
 const backTop = document.getElementById('backTop');
 const header = document.getElementById('siteHeader');
@@ -1633,16 +1677,21 @@ function syncScrollNav() {
     if (on) a.setAttribute('aria-current', 'location');
     else a.removeAttribute('aria-current');
   });
+  scheduleHeroGalleryParallax();
 }
 window.addEventListener('scroll', syncScrollNav, { passive: true });
 syncScrollNav();
 backTop.onclick = () => window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
-window.addEventListener('resize', positionCatIndicator);
+window.addEventListener('resize', () => {
+  positionCatIndicator();
+  scheduleHeroGalleryParallax();
+});
 if (document.fonts && document.fonts.ready) {
   document.fonts.ready.then(() => requestAnimationFrame(positionCatIndicator));
 }
 
 applyAll();
+updateHeroGalleryParallax();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

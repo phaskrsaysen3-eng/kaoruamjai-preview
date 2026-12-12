@@ -20,10 +20,10 @@
     '<link rel="icon" href="' + b + 'favicon.ico" sizes="32x32">' +
     '<link rel="icon" href="' + b + 'assets/logo.svg" type="image/svg+xml">' +
     '<link rel="apple-touch-icon" href="' + b + 'img/icons/apple-touch-icon.png">' +
-    '<link rel="stylesheet" href="' + b + 'css/tokens.css?v=65">' +
-    '<link rel="stylesheet" href="' + b + 'css/base.css?v=65">' +
-    '<link rel="stylesheet" href="' + b + 'css/site.css?v=65">' +
-    '<script src="' + b + 'js/boot.js?v=65"><\/script>'
+    '<link rel="stylesheet" href="' + b + 'css/tokens.css?v=66">' +
+    '<link rel="stylesheet" href="' + b + 'css/base.css?v=66">' +
+    '<link rel="stylesheet" href="' + b + 'css/site.css?v=66">' +
+    '<script src="' + b + 'js/boot.js?v=66"><\/script>'
   );
 })();
 </script>
@@ -35,33 +35,33 @@
 :root,
 :root[data-theme="light"] {
   --bg: #FFFFFF;
-  --card: #F8F8F8;
-  --card-2: #F1F1F1;
-  --ink: #111111;
-  --ink-body: #333333;
-  --sub: #555555;
-  --sub-readable: #333333;
-  --line: #D9D9D9;
-  --line-strong: #BFBFBF;
-  --go: #000000;
-  --god: #111111;
+  --card: #F7F7F8;
+  --card-2: #EDEEF1;
+  --ink: #101116;
+  --ink-body: #292B32;
+  --sub: #545760;
+  --sub-readable: #292B32;
+  --line: #DFE2E6;
+  --line-strong: #C7CBD2;
+  --go: #15803D;
+  --god: #166534;
   --on-accent: #FFFFFF;
   --font-display: 'Prompt', sans-serif;
   --font-body: 'IBM Plex Sans Thai', sans-serif;
 }
 :root[data-theme="dark"] {
-  --bg: #000000;
-  --card: #111111;
-  --card-2: #181818;
+  --bg: #0A0B0F;
+  --card: #101116;
+  --card-2: #171920;
   --ink: #FFFFFF;
-  --ink-body: #E5E5E5;
-  --sub: #B0B0B0;
-  --sub-readable: #E5E5E5;
-  --line: #2A2A2A;
-  --line-strong: #404040;
-  --go: #FFFFFF;
-  --god: #FFFFFF;
-  --on-accent: #000000;
+  --ink-body: #E6E8EC;
+  --sub: #B2B6C0;
+  --sub-readable: #E6E8EC;
+  --line: #282B34;
+  --line-strong: #3C404D;
+  --go: #34D399;
+  --god: #6EE7B7;
+  --on-accent: #0A0B0F;
 }
 body {
   margin: 0;
@@ -71,9 +71,9 @@ body {
 }
 </style>
 <noscript>
-  <link rel="stylesheet" href="css/tokens.css?v=65">
-  <link rel="stylesheet" href="css/base.css?v=65">
-  <link rel="stylesheet" href="css/site.css?v=65">
+  <link rel="stylesheet" href="css/tokens.css?v=66">
+  <link rel="stylesheet" href="css/base.css?v=66">
+  <link rel="stylesheet" href="css/site.css?v=66">
 </noscript>
 </head>
 <body class="page">
@@ -137,7 +137,7 @@ body {
   }
   var m = document.createElement('script');
   m.type = 'module';
-  m.src = b + 'js/site.js?v=65';
+  m.src = b + 'js/site.js?v=66';
   document.body.appendChild(m);
 })();
 </script>
@@ -209,7 +209,7 @@ body {
     var dict = T[lang];
 
     document.title = dict.title;
-    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#000000' : '#FFFFFF');
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#0A0B0F' : '#FFFFFF');
 
     var nodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < nodes.length; i++) {
