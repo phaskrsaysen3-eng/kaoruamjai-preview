@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FFFFFF">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B140E">
+<meta name="color-scheme" content="dark light">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ก้าวรวมใจ">
@@ -29,10 +29,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/tokens.css?v=66">
-<link rel="stylesheet" href="css/base.css?v=66">
-<link rel="stylesheet" href="css/site.css?v=66">
-<script src="js/boot.js?v=66"></script>
+<link rel="stylesheet" href="css/tokens.css?v=67">
+<link rel="stylesheet" href="css/base.css?v=67">
+<link rel="stylesheet" href="css/site.css?v=67">
+<script src="js/boot.js?v=67"></script>
 </head>
 <body class="page">
 <a class="skip" href="#main" data-i18n="skip">ข้ามไปเนื้อหา</a>
@@ -46,7 +46,7 @@
       <a href="credits.html" aria-current="page" data-i18n="nav_credits">เครดิต</a>
     </nav>
     <div class="head-tools" aria-label="การตั้งค่าการแสดงผล" data-i18n-aria="tools_aria">
-      <button type="button" class="dn-switch" id="themeBtn" role="switch" aria-checked="false" aria-label="สลับโหมดสว่างและโหมดมืด">
+      <button type="button" class="dn-switch" id="themeBtn" role="switch" aria-checked="true" aria-label="สลับโหมดมืดและโหมดสว่าง">
         <span class="dn-thumb" aria-hidden="true">
           <svg class="ic-sun" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
           <svg class="ic-moon" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -327,7 +327,7 @@
 </footer>
 
 <script nomodule src="js/nomodule.js"></script>
-<script type="module" src="js/site.js?v=66"></script>
+<script type="module" src="js/site.js?v=67"></script>
 <script>
 (function () {
   var T = {
@@ -563,12 +563,12 @@
 
   function syncUI(p) {
     var lang = p && p.lang === 'en' ? 'en' : 'th';
-    var theme = p && p.theme === 'dark' ? 'dark' : 'light';
+    var theme = p && p.theme === 'light' ? 'light' : 'dark';
     var size = p && (p.size === 'l' || p.size === 'xl') ? p.size : 'm';
     var dict = T[lang];
 
     document.title = dict.title;
-    if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#0A0B0F' : '#FFFFFF');
+    if (themeMeta) themeMeta.setAttribute('content', theme === 'light' ? '#F4F8F2' : '#0B140E');
 
     var nodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < nodes.length; i++) {

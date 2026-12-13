@@ -104,7 +104,7 @@ function syncHeaderControls() {
     const k = el.dataset.appI18n;
     if (dict[k]) el.textContent = dict[k];
   });
-  const p = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'light', size: S.settings.size, lang: en ? 'en' : 'th' };
+  const p = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'dark', size: S.settings.size, lang: en ? 'en' : 'th' };
   const themeBtn = document.getElementById('appThemeBtn');
   const themeLbl = document.getElementById('appThemeLbl');
   const langBtn = document.getElementById('appLangBtn');
@@ -1075,7 +1075,7 @@ V.family = () => {
 
 V.settings = () => {
   const en = isEn();
-  const prefs = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'light', lang: en ? 'en' : 'th' };
+  const prefs = (typeof window !== 'undefined' && window.__kjPrefs?.get?.()) || { theme: 'dark', lang: en ? 'en' : 'th' };
   speech = en
     ? 'Settings page: customize theme, language, text size, voice, motion, and device data'
     : 'หน้าตั้งค่า ปรับขนาดตัวหนังสือ เสียงอ่าน ภาพเคลื่อนไหว และข้อมูลของฉัน';
@@ -1086,7 +1086,7 @@ V.settings = () => {
     ${sampleBar()}
     <div class="top">${back('step')}<div style="flex:1;min-width:0"><h1 class="h title">${en ? 'Settings' : 'ตั้งค่า'}</h1></div></div>
     <div class="card col">
-      <b class="h" style="font-size:1.15rem">${en ? 'Theme' : 'โหมดสีหน้าจอ'}</b>${prefSeg('theme', prefs.theme, [['light', en ? 'Light (Pure)' : 'โหมดสว่าง'], ['dark', en ? 'Dark (Obsidian)' : 'โหมดมืด (สบายตา)']])}
+      <b class="h" style="font-size:1.15rem">${en ? 'Theme' : 'โหมดสีหน้าจอ'}</b>${prefSeg('theme', prefs.theme, [['dark', en ? 'Dark (Low Glare)' : 'โหมดมืด (สบายตา)'], ['light', en ? 'Light (High Contrast)' : 'โหมดสว่าง']])}
       <b class="h" style="font-size:1.15rem;margin-top:6px">${en ? 'Language' : 'ภาษา'}</b>${prefSeg('lang', prefs.lang, [['th', 'ภาษาไทย'], ['en', 'English']])}
     </div>
     <div class="card col"><b class="h" style="font-size:1.15rem">${en ? 'Text Size' : 'ขนาดตัวอักษร'}</b>${seg('size', [['m', en ? 'Normal' : 'ปกติ'], ['l', en ? 'Large' : 'ใหญ่'], ['xl', en ? 'Extra Large' : 'ใหญ่มาก']])}</div>

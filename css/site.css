@@ -1,7 +1,7 @@
-/* Hallmark · shape: document · genre: editorial · theme: brand · modes: light+dark · surface: absolute · redesign: restyle
- * paper: #FFFFFF · accent: #15803D · display: Prompt · body: IBM Plex Sans Thai · hero: Document · nav: sticky-bar · footer: unified · signature: Monochrome Premium and Soft Green Aura document and error pages with frosted header, living botanical mist aura, and synced theme, language, and text-size controls
- * axes: light/grotesk-sans/chromatic-green · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, Monochrome Premium and Soft Green Aura document and 404 system sharing tokens.css emerald accents and obsidian dark surfaces with frosted header and subtle GPU living aura */
+/* Hallmark · shape: document · genre: editorial · theme: brand · modes: dark+light · redesign: restyle
+ * paper: oklch(16.8% 0.017 152) · accent: oklch(44% 0.12 152) · display: Prompt · body: IBM Plex Sans Thai · hero: Document · nav: sticky-bar · footer: unified · signature: Botanical Charcoal dark-default and Botanical Light document and error pages with frosted header, living botanical mist aura, and synced theme, language, and text-size controls
+ * axes: dark/grotesk-sans/chromatic-green · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, Botanical Charcoal dark-default and Botanical Light document and 404 system sharing tokens.css OKLCH surfaces with frosted header and subtle GPU living aura */
 
 @keyframes siteAuraDrift {
   0%, 100% {
@@ -243,35 +243,35 @@ a {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--color-sun);
-  color: var(--color-sun-ink);
+  background: var(--color-moon);
+  color: var(--color-moon-ink);
   display: flex;
   align-items: center;
   justify-content: center;
-  transform: translateX(0);
+  transform: translateX(22px);
   transition: transform var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
 }
 
-:root[data-theme="dark"] .dn-thumb {
-  transform: translateX(22px);
-  background: var(--color-moon);
-  color: var(--color-moon-ink);
+:root[data-theme="light"] .dn-thumb {
+  transform: translateX(0);
+  background: var(--color-sun);
+  color: var(--color-sun-ink);
 }
 
 .dn-thumb .ic-sun {
-  display: block;
+  display: none;
 }
 
 .dn-thumb .ic-moon {
-  display: none;
-}
-
-:root[data-theme="dark"] .dn-thumb .ic-sun {
-  display: none;
-}
-
-:root[data-theme="dark"] .dn-thumb .ic-moon {
   display: block;
+}
+
+:root[data-theme="light"] .dn-thumb .ic-sun {
+  display: block;
+}
+
+:root[data-theme="light"] .dn-thumb .ic-moon {
+  display: none;
 }
 
 .head-note {

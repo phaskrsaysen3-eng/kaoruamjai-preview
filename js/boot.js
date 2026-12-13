@@ -6,7 +6,7 @@
   var r = document.documentElement;
 
   function normTheme(t) {
-    return t === 'dark' ? 'dark' : 'light';
+    return t === 'light' ? 'light' : 'dark';
   }
   function normSize(sz) {
     if (sz === '1' || sz === 1 || sz === 'l' || sz === 'L') return 'l';
@@ -67,7 +67,7 @@
     var theme = qpTheme ||
       (legTheme === 'light' || legTheme === 'dark' ? legTheme : null) ||
       (v2s && (v2s.theme === 'light' || v2s.theme === 'dark') ? v2s.theme : null) ||
-      'light';
+      'dark';
 
     var lang = qpLang ||
       (legLang === 'th' || legLang === 'en' ? legLang : null) ||
@@ -105,7 +105,7 @@
   function syncThemeColor(theme) {
     try {
       var meta = document.querySelector && document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#000000' : '#FFFFFF');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#F4F8F2' : '#0B140E');
     } catch (e) { /* ignore */ }
   }
 
